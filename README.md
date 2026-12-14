@@ -11,26 +11,27 @@
 > A curated, continuously-updated summary of **AI agent (LLM agent) evaluation methods**, plus a panorama of **60+ agent benchmarks** from Chinese and international teams: what to measure, how to measure, what to measure with, and what can go wrong.
 > Verified up to **Dec 2026**. If this helps you, a ⭐ is appreciated.
 >
-> 📌 Note: the full documents under `docs/` are currently in **Simplified Chinese**; this page is the English overview. English translations of the docs are on the roadmap — contributions welcome.
+> 📌 All documents are bilingual: English versions under [`docs/en/`](docs/en/), Chinese versions under [`docs/`](docs/) (Chinese entry point: [README_CN.md](README_CN.md)).
 
 ## 🔥 News
 
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
-- **[2026-12-14]** Added [08 - Chinese & International Agent Benchmarks](docs/08-国内外Agent基准数据集.md): a panorama of 60+ benchmarks (25+ from Chinese teams, 40+ international) with institution, size, scoring method, and a quick-pick table.
+- **[2026-12-14]** All documents are now bilingual — English versions of docs 01–08 live under [`docs/en/`](docs/en/).
+- **[2026-12-14]** Added [08 - Chinese & International Agent Benchmarks](docs/en/08-china-and-international-benchmarks.md): a panorama of 60+ benchmarks (25+ from Chinese teams, 40+ international) with institution, size, scoring method, and a quick-pick table.
 - **[2026-12-14]** Initial release: docs 01–07, the evaluation methodology series (overview / metrics / benchmark deep-dives / methodology / tools / best practices / references).
 
 ## 📖 Contents
 
 | Doc | Summary |
 | --- | --- |
-| [01 Overview (中文)](docs/01-评测概述.md) | 🧭 What agent evaluation is, how it differs from static LLM evals, why it's hard, and the three evaluation layers |
-| [02 Dimensions & Metrics (中文)](docs/02-评测维度与指标.md) | 📏 Capability dimensions; outcome / trajectory / reliability / cost / safety metrics; pass@k vs pass^k |
-| [03 Mainstream Benchmarks (中文)](docs/03-主流评测基准.md) | 🔍 Deep-dives: SWE-bench family, τ-bench family, GAIA / GAIA-2, WebArena, OSWorld, Terminal-Bench (status as of 2026-12) |
-| [08 Benchmark Panorama (中文)](docs/08-国内外Agent基准数据集.md) | 🗂️ **60+ benchmarks**, Chinese & international, grouped by capability domain, with a selection cheat-sheet |
-| [04 Methodology (中文)](docs/04-评测方法学.md) | 🧪 Outcome vs trajectory evals, deterministic graders, LLM-as-a-Judge, human graders, offline vs online |
-| [05 Tools & Frameworks (中文)](docs/05-评测工具与框架.md) | 🛠️ LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo — comparison and selection advice |
-| [06 Challenges & Best Practices (中文)](docs/06-挑战与最佳实践.md) | ⚠️ The contamination / non-determinism / cost trilemma, benchmark wear-out, judge bias, a practical checklist |
-| [07 References (中文)](docs/07-参考资料.md) | 📚 Surveys, papers, official docs and engineering blogs |
+| [01 Overview](docs/en/01-overview.md) | 🧭 What agent evaluation is, how it differs from static LLM evals, why it's hard, and the three evaluation layers |
+| [02 Dimensions & Metrics](docs/en/02-dimensions-and-metrics.md) | 📏 Capability dimensions; outcome / trajectory / reliability / cost / safety metrics; pass@k vs pass^k |
+| [03 Mainstream Benchmarks](docs/en/03-mainstream-benchmarks.md) | 🔍 Deep-dives: SWE-bench family, τ-bench family, GAIA / GAIA-2, WebArena, OSWorld, Terminal-Bench (status as of 2026-12) |
+| [08 Benchmark Panorama](docs/en/08-china-and-international-benchmarks.md) | 🗂️ **60+ benchmarks**, Chinese & international, grouped by capability domain, with a selection cheat-sheet |
+| [04 Methodology](docs/en/04-methodology.md) | 🧪 Outcome vs trajectory evals, deterministic graders, LLM-as-a-Judge, human graders, offline vs online |
+| [05 Tools & Frameworks](docs/en/05-tools-and-frameworks.md) | 🛠️ LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo — comparison and selection advice |
+| [06 Challenges & Best Practices](docs/en/06-challenges-and-best-practices.md) | ⚠️ The contamination / non-determinism / cost trilemma, benchmark wear-out, judge bias, a practical checklist |
+| [07 References](docs/en/07-references.md) | 📚 Surveys, papers, official docs and engineering blogs |
 
 ## 🗺️ Knowledge Map
 
