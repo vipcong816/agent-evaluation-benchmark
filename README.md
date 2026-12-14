@@ -20,6 +20,7 @@
 ## 🔥 News
 
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
+- **[2026-12-14]** Practitioner content upgrade: [11 - Judge Prompt Library](docs/en/11-judge-prompt-library.md) (copy-paste templates), [12 - Cheatsheet](docs/en/12-cheatsheet.md) (one-page reference), machine-readable [`data/benchmarks.json`](data/benchmarks.json) (83 entries), trend charts in [doc 09](docs/en/09-benchmark-results.md).
 - **[2026-12-14]** Added [10 - International Benchmarks in Detail](docs/en/10-international-benchmarks.md): per-dataset profiles of the ~20 most important English benchmarks (task format, environment, scoring, leaderboard status, when to use).
 - **[2026-12-14]** Added [09 - Benchmark Results at a Glance](docs/en/09-benchmark-results.md): published results across major benchmarks (GAIA 15%→94.35%, τ-bench pass^8 <25%, OSWorld vs humans, safety compliance rates), each dated and sourced.
 - **[2026-12-14]** Added [`evalkit/`](evalkit/): a zero-dependency Python toolkit implementing the methodology — deterministic graders, per-dimension LLM judge, pass@k/pass^k stats, harness + markdown reports, with 39 unit tests.
@@ -37,6 +38,10 @@
 | [08 Benchmark Panorama](docs/en/08-china-and-international-benchmarks.md) | 🗂️ **60+ benchmarks**, Chinese & international, grouped by capability domain, with a selection cheat-sheet |
 | [09 Benchmark Results](docs/en/09-benchmark-results.md) | 🏆 Prior **published results** on major benchmarks (dated & sourced), human–agent gaps, 3-year trend lines |
 | [10 International Benchmarks in Detail](docs/en/10-international-benchmarks.md) | 🔬 Per-dataset profiles of the ~20 most important **English benchmarks**: task format, environment, scoring, status, when to use |
+| [11 Judge Prompt Library](docs/en/11-judge-prompt-library.md) | 🧾 Copy-paste **LLM judge prompt templates** (9 dimensions incl. grounding, false completion, safety) + usage rules |
+| [12 Cheatsheet](docs/en/12-cheatsheet.md) | ⚡ One-page **cheatsheet**: metrics, grader decision tree, benchmark quick-pick, launch checklist |
+
+**Data**: machine-readable benchmark list — [`data/benchmarks.json`](data/benchmarks.json) ｜ [`data/benchmarks.csv`](data/benchmarks.csv) (83 entries, schema documented in [`data/README.md`](data/README.md)).
 | [04 Methodology](docs/en/04-methodology.md) | 🧪 Outcome vs trajectory evals, deterministic graders, LLM-as-a-Judge, human graders, offline vs online |
 | [05 Tools & Frameworks](docs/en/05-tools-and-frameworks.md) | 🛠️ LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo — comparison and selection advice |
 | [06 Challenges & Best Practices](docs/en/06-challenges-and-best-practices.md) | ⚠️ The contamination / non-determinism / cost trilemma, benchmark wear-out, judge bias, a practical checklist |

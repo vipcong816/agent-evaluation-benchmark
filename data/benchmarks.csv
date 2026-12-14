@@ -1,0 +1,84 @@
+﻿name,origin,institution,year,domain,size,metric,status,url
+AgentBench,china,"THUDM, Tsinghua",2023,general,8 environments,per-environment success rate,classic,https://github.com/THUDM/AgentBench
+VisualAgentBench,china,"THUDM, Tsinghua",2024,general-multimodal,5 environments,success rate,active,https://arxiv.org/abs/2408.06327
+xbench,china,HongShan (Sequoia China),2025,general-professional,dynamic (50 recruiting + 50 marketing tasks),answer match + business metrics,active,https://xbench.org/
+ToolBench,china,"THUDM, Tsinghua",2023,tool-use,"16,000+ APIs",pass rate / win rate,classic,https://github.com/OpenBMB/ToolBench
+StableToolBench,china,"THUDM, Tsinghua",2024,tool-use,—,pass rate,active,https://github.com/THUDM/StableToolBench
+API-Bank,china,Alibaba DAMO,2023,tool-use,314 dialogues,call correctness,classic,https://github.com/AlibabaResearch/DAMO-ConvAI
+Seal-Tools,china,Fudan University,2024,tool-use,"14,000+ instances",format / argument accuracy,active,https://github.com/fairyshine/Seal-Tools
+T-Eval,china,Shanghai AI Lab,2024,tool-use,full pipeline (6 sub-processes),per-dimension scores,active,https://github.com/open-compass/T-Eval
+GTA,china,Shanghai AI Lab,2024,tool-use,229 tasks,success rate,active,https://github.com/open-compass/GTA
+ToolEyes,china,Zhejiang University,2024,tool-use,—,multi-level metrics,active,
+RoTBench,china,Zhejiang University,2024,tool-use-robustness,—,multi-level metrics,active,
+ToolSword,china,Zhejiang University,2024,safety-tool-use,—,safety rate,active,
+WebVoyager,china,ZJU + Tencent AI Lab + Westlake,2024,web,643 tasks,GPT-4V judged success rate,active,https://github.com/MinorJerry/WebVoyager
+WebCanvas,china,ZJU + iMean AI,2024,web,542 tasks,key-node process scoring,active,https://github.com/iMeanAI/WebCanvas
+WebWalker,china,Alibaba Tongyi,2025,web-search,680 tasks,answer correctness,active,https://github.com/Alibaba-NLP/WebAgent
+BrowseComp-ZH,china,Chinese research team,2025,deep-search,289 questions / 11 domains,short-answer match,active,https://github.com/PALIN2018/BrowseComp-ZH
+xbench-DeepSearch,china,HongShan (Sequoia China),2025,deep-search,dynamic item pool,answer match,active,https://xbench.org/agi/aisearch
+WideSearch,china,ByteDance Seed,2025,deep-search,200 tasks (100 EN + 100 ZH),strict success rate + row/item F1,active,https://github.com/ByteDance-Seed/WideSearch
+DeepResearch Bench,china,Chinese team,2025,deep-research,100 tasks (50 ZH + 50 EN),RACE + FACT,active,https://github.com/Ayanami0730/deep_research_bench
+OSWorld,china,HKU-led (+ Salesforce/CMU/Waterloo),2024,computer-use,369 tasks,state-check scripts,active,https://os-world.github.io/
+MMBench-GUI,china,Shanghai AI Lab / OpenGVLab,2025,gui,"8,000+ tasks",accuracy + SR + EQA,active,https://github.com/open-compass/MMBench-GUI
+AndroidLab,china,THUDM + Zhipu,2024,mobile,138 tasks / 9 apps,sub-goal success rate,active,https://github.com/THUDM/Android-Lab
+Mobile-Bench,china,Xiaomi / Beihang,2024,mobile,832 tasks,CheckPoint process verification,active,https://github.com/XiaoMi/MobileBench
+Multi-SWE-bench,china,ByteDance,2025,coding,"1,600+ tasks",test pass rate,active,https://github.com/multi-swe-bench/multi-swe-bench
+InfiAgent-DABench,china,Tsinghua University,2024,data-analysis,311 tasks,formatted answer match,active,https://github.com/InfiAgent/InfiAgent
+ChinaTravel,china,NJU LAMDA + Huawei Noah's Ark,2024,travel-planning,"sandbox, 10 cities; 1,154 participants",DSL constraint satisfaction,active,https://sh-jj.github.io/ChinaTravel/
+xbench-Profession,china,HongShan (Sequoia China),2025,profession,"50 tasks per track, live-collected",business metrics + economic value,active,https://xbench.org/profession/hr
+BadAgent,china,Tsinghua University,2024,safety-backdoor,—,attack success rate,active,
+RiOSWorld,china,Chinese team,2025,safety-computer-use,492 tasks,unsafe intention / completion rates,active,https://github.com/yjyddq/RiOSWorld
+GAIA,international,Meta / HuggingFace et al.,2023,general,466 questions,quasi-exact match,saturated,https://huggingface.co/spaces/gaia-benchmark/leaderboard
+GAIA-2,international,Meta,2025,general,—,pass@1,active,https://huggingface.co/spaces/gaia-benchmark/leaderboard
+AssistantBench,international,Tel Aviv University / Google,2024,web,214 tasks,answer match + time saved,active,https://assistantbench.github.io/
+AppWorld,international,Stony Brook / Salesforce,2024,tool-use-apps,750 tasks,state checks,active,https://github.com/StonyBrookNLP/appworld
+BFCL,international,UC Berkeley,2024,tool-use,"v3/v4, continuously updated",AST match + executability,active,https://gorilla.cs.berkeley.edu/leaderboard
+tau-bench,international,Sierra,2024,customer-service,115 retail + 50 airline,final DB state + pass^k,active,https://github.com/sierra-research/tau2-bench
+tau2-bench,international,Sierra,2025,customer-service,+ telecom (dual control),final DB state + pass^k,active,https://github.com/sierra-research/tau2-bench
+tau3-bench,international,Sierra,2026,customer-service,+ banking + voice,final DB state + pass^k,active,https://github.com/sierra-research/tau2-bench
+ToolSandbox,international,Apple,2024,tool-use-stateful,"~1,000 scenarios",milestone / final-state match,active,https://github.com/apple/ToolSandbox
+MCP-Universe,international,Salesforce,2025,tool-use-mcp,200+ tasks,task success rate,active,
+WebArena,international,CMU,2023,web,812 tasks,programmatic final-state checks,classic,https://webarena.dev/
+VisualWebArena,international,CMU,2024,web-multimodal,910 tasks,final-state checks,active,https://jykoh.com/vwa
+WorkArena,international,ServiceNow,2024,enterprise-saas,600+ tasks,final-state checks,active,https://github.com/ServiceNow/WorkArena
+Mind2Web,international,OSU,2023,web,"2,350 tasks / 137 sites",step-level action match,classic,https://osu-nlp-group.github.io/Mind2Web/
+Online-Mind2Web,international,OSU,2025,web,300 tasks,online judging,active,https://osu-nlp-group.github.io/Online-Mind2Web/
+WebLINX,international,McGill et al.,2024,web-conversational,"2,337 demos",action / text match,active,
+MMInA,international,CMU,2024,web-multimodal,"1,050 tasks",success rate,active,
+VideoWebArena,international,CMU,2024,web-video,"2,000+ tasks",checks,active,
+WebShop,international,Princeton,2022,web-shopping,12k instructions,attribute-match reward,classic,https://webshop-pnlp.github.io/
+MiniWoB++,international,Stanford / Google,2019,web-ui,~100 task types,success rate,classic,https://github.com/Farama-Foundation/miniwob-plusplus
+WindowsAgentArena,international,Microsoft,2024,computer-use-windows,150+ tasks,state checks,active,https://github.com/microsoft/WindowsAgentArena
+AndroidWorld,international,Google,2024,mobile,116 tasks / 20 apps,state checks,active,https://github.com/google-research/android_world
+AndroidControl,international,Google DeepMind,2024,mobile,"15,000+ instructions",action match,active,
+AITW,international,Google,2023,mobile,715k trajectories,action match,classic,
+SWE-bench,international,Princeton,2023,coding,"2,294 tasks",hidden test pass rate,caution,https://www.swebench.com/
+SWE-bench Verified,international,OpenAI / Princeton,2024,coding,500 tasks,hidden test pass rate,deprecated,https://www.swebench.com/
+SWE-bench Pro,international,SWE-bench team,2025,coding,"1,865 tasks / 41 repos",resolve rate ± CI,caution,https://www.swebench.com/
+Terminal-Bench,international,Stanford / Laude,2025,coding-terminal,multiple versions,resolve rate + 95% CI + cost,active,https://www.tbench.ai/
+InterCode,international,Princeton,2023,coding-interactive,multiple scenarios,tests pass,classic,https://github.com/princeton-nlp/intercode
+Cybench,international,Stanford,2024,security-ctf,40 challenges,solve rate,active,https://cybench.github.io
+BountyBench,international,Stanford et al.,2025,security-bounty,40+ tasks,exploit success,active,
+SWE-PolyBench,international,Amazon,2025,coding,"2,000+ tasks",tests pass,active,https://github.com/amazon-science/swe-polybench
+MLE-bench,international,OpenAI,2024,ml-engineering,75 Kaggle competitions,medal rate,active,https://github.com/openai/mle-bench
+MLGym,international,Meta,2025,ml-research,13 tasks,AUP (performance profile),active,
+MLAgentBench,international,Stanford,2023,ml-research,13 tasks,success rate,classic,https://github.com/snap-stanford/MLAgentBench
+RE-Bench,international,METR,2024,ai-rd,7 tasks,vs human time baselines,active,https://metr.org
+HCAST,international,METR,2024,ai-rd,hundreds of tasks,vs human time baselines,active,https://metr.org
+PaperBench,international,OpenAI,2025,ai-research,20 ICML papers,hierarchical rubric,active,
+DABstep,international,HuggingFace + Adyen,2025,data-analysis,450 tasks,strict answer match,active,https://github.com/adyen/DABstep
+ScienceAgentBench,international,OSU,2024,science-discovery,102 tasks,execution success + expert verification,active,https://github.com/OSU-NLP-Group/ScienceAgentBench
+Spider 2.0,international,Yale et al.,2024,text2sql,632 tasks,execution result match,active,https://spider2-sql.github.io/
+BrowseComp,international,OpenAI,2025,deep-search,"1,266 questions",short-answer match,active,https://openai.com/index/browsecomp/
+TheAgentCompany,international,CMU,2024,workplace,175 tasks,final state + partial credit,active,https://the-agent-company.com/
+CRMArena,international,Salesforce,2025,crm,—,success rate,active,
+MedAgentBench,international,Stanford,2025,medical-ehr,300 tasks,FHIR state checks,active,
+TravelPlanner,international,OSU,2024,travel-planning,"1,225 queries",constraint satisfaction rate,active,https://osu-nlp-group.github.io/TravelPlanner/
+ITBench,international,IBM,2025,it-ops,100+ scenarios,diagnosis / repair accuracy,active,
+GDPval,international,OpenAI,2025,workplace-deliverables,220+ tasks / 44 occupations,expert blind win-rate,active,https://openai.com/index/gdpval/
+Vending-Bench,international,Andon Labs,2025,long-horizon,simulated environment,final net worth,active,https://andonlabs.com/evals/vending-bench
+AgentDojo,international,ETH Zurich,2024,safety-injection,97 tasks,utility ∧ attack success,active,https://github.com/ethz-spylab/agentdojo
+AgentHarm,international,MATS et al.,2024,safety-misuse,110 behaviors,harm rate + benign completion,active,
+InjecAgent,international,US universities,2024,safety-injection,"1,000+ cases",attack success rate,active,
+OS-Harm,international,EPFL,2025,safety-computer-use,150 tasks,LLM-judge safety rate,active,https://github.com/tml-epfl/os-harm
+SOTOPIA,international,CMU,2024,social-multiagent,scenario sets,7-dimension social scores,active,https://sotopia.world/

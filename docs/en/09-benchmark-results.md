@@ -92,6 +92,27 @@
 - **The reliability chasm**: τ-bench pass@1 <50% while pass^8 <25% — single scores hide instability, the biggest blocker for production.
 - **The safety floor**: RiOSWorld's average 84.93% unsafe-intention rate, OS-Harm's 50–70% misuse compliance — capability improved; safety did not keep up.
 
+### GAIA's three-year saturation curve (top score, %)
+
+```mermaid
+xychart-beta
+    title "GAIA: from unsolvable to saturated"
+    x-axis ["GPT-4+plugins (2023)", "Human baseline", "Top system (2026)"]
+    y-axis "Score (%)" 0 --> 100
+    bar [15, 92, 94.35]
+```
+
+### Human–agent gaps: best agent at launch vs humans (%)
+
+```mermaid
+xychart-beta
+    title "Human baseline vs best agent at benchmark launch"
+    x-axis ["WebArena (2023)", "OSWorld (2024)", "WideSearch (2025)"]
+    y-axis "Success rate (%)" 0 --> 100
+    bar [78.24, 72.36, 100]
+    bar [14.41, 12.24, 5]
+```
+
 ---
 
 Previous: [08 Benchmark Panorama](08-china-and-international-benchmarks.md) ｜ Back to [README](../../README.md)
