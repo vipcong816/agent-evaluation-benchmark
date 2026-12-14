@@ -1,6 +1,7 @@
-# Agent 评测方法总结（Agent Evaluation）
+# Agent 评测方法与基准数据集（Agent Evaluation & Benchmarks）
 
-> 系统梳理 AI Agent（LLM Agent）的评测方法：评什么、怎么评、用什么评、有哪些坑。
+> 系统梳理 AI Agent（LLM Agent）的评测方法与基准数据集：评什么、怎么评、用什么评、有哪些坑。
+> 仓库地址：[github.com/vipcong816/agent-evaluation-benchmark](https://github.com/vipcong816/agent-evaluation-benchmark)
 > 内容更新至 **2026-12**。
 
 ## 为什么做这个总结
@@ -12,7 +13,7 @@ Agent（能感知环境、规划、调用工具、多步执行的 LLM 系统）�
 - 任务可能**部分成功**，0/1 打分会丢失大量信息；
 - 公开基准会**被污染、会饱和、会磨损**（SWE-bench Verified 从默认答案到被弃用只用了不到两年）。
 
-本仓库把分散在论文、工程博客和基准文档中的评测知识整理成一套可落地的参考。
+本仓库把分散在论文、工程博客和基准文档中的评测知识整理成一套可落地的参考，并收录国内外 60+ 个 Agent 基准数据集的全景目录（见 [08 篇](docs/08-国内外Agent基准数据集.md)）。
 
 ## 目录
 
@@ -45,7 +46,8 @@ Agent（能感知环境、规划、调用工具、多步执行的 LLM 系统）�
 - 编码：SWE-bench Verified 已于 2026-02 被 OpenAI 停止报告（污染），SWE-bench Pro 亦被发现约 30% 任务有问题 —— 分数需谨慎解读；
 - 客服/工具策略遵循：τ-bench / τ² / τ³ 系列仍是可靠性评测标杆；
 - 通用助理：GAIA 已饱和（榜首 94.35%），转向 GAIA-2（最佳 pass@1 约 42%）；
-- 没有任何公开基准同时控制住了污染、非确定性、成本三大威胁 —— **生产环境必须自建评测集**。
+- 没有任何公开基准同时控制住了污染、非确定性、成本三大威胁 —— **生产环境必须自建评测集**；
+- 更多基准（含国内团队的 AgentBench、ToolBench、BrowseComp-ZH、xbench、MMBench-GUI 等 60+ 个）见 [08-国内外Agent基准数据集](docs/08-国内外Agent基准数据集.md)。
 
 ## 快速上手建议
 
