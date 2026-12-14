@@ -1,0 +1,117 @@
+# Agent 评测方法与基准数据集（Agent Evaluation & Benchmarks）
+
+**[English](README.md)** | **中文**
+
+[![Stars](https://img.shields.io/github/stars/vipcong816/agent-evaluation-benchmark?style=social)](https://github.com/vipcong816/agent-evaluation-benchmark/stargazers)
+[![Forks](https://img.shields.io/github/forks/vipcong816/agent-evaluation-benchmark?style=social)](https://github.com/vipcong816/agent-evaluation-benchmark/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/vipcong816/agent-evaluation-benchmark)](https://github.com/vipcong816/agent-evaluation-benchmark/commits/master)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+> 系统梳理 AI Agent（LLM Agent）的**评测方法** + 收录国内外 **60+ 个 Agent 基准数据集**全景：评什么、怎么评、用什么评、有哪些坑。
+> 内容持续更新，当前核验至 **2026-12**。觉得有用欢迎 ⭐ Star。
+
+## 🔥 更新记录
+
+- **[2026-12-14]** 仓库更名 `agent-evaluation-benchmark`；README 全面改版（徽章、双语、知识地图）。
+- **[2026-12-14]** 新增 [08-国内外Agent基准数据集](docs/08-国内外Agent基准数据集.md)：60+ 基准全景目录（国内 25+，国外 40+），含机构、规模、评分方式与选用速查。
+- **[2026-12-14]** 首次发布：01–07 评测方法体系（概述 / 维度指标 / 基准深析 / 方法学 / 工具 / 最佳实践 / 参考资料）。
+
+## 📖 目录
+
+| 文档 | 内容 |
+| --- | --- |
+| [01-评测概述](docs/01-评测概述.md) | 🧭 什么是 Agent 评测、与传统 LLM 评测的区别、难点与评测分层 |
+| [02-评测维度与指标](docs/02-评测维度与指标.md) | 📏 能力维度、结果 / 过程 / 可靠性 / 成本 / 安全五类指标，pass@k 与 pass^k |
+| [03-主流评测基准](docs/03-主流评测基准.md) | 🔍 SWE-bench 系列、τ-bench 系列、GAIA / GAIA-2、WebArena、OSWorld、Terminal-Bench 现状深析 |
+| [08-国内外Agent基准数据集](docs/08-国内外Agent基准数据集.md) | 🗂️ **60+ 基准数据集全景目录**（国内 / 国外分区，按能力域分类 + 选用速查） |
+| [04-评测方法学](docs/04-评测方法学.md) | 🧪 结果评测 vs 轨迹评测、确定性评分器、LLM-as-Judge、人工评测、离线 vs 在线 |
+| [05-评测工具与框架](docs/05-评测工具与框架.md) | 🛠️ LangSmith、Langfuse、Inspect AI、DeepEval、Promptfoo 等选型对比 |
+| [06-挑战与最佳实践](docs/06-挑战与最佳实践.md) | ⚠️ 污染 / 非确定性 / 成本三难、基准磨损、评委偏差、落地 Checklist |
+| [07-参考资料](docs/07-参考资料.md) | 📚 论文、综述、官方文档与工程博客链接 |
+
+## 🗺️ 知识地图
+
+```mermaid
+mindmap
+  root((Agent 评测))
+    评什么
+      结果质量
+      过程轨迹
+      可靠性 pass@k / pass^k
+      成本 token / 时延 / 步骤
+      安全合规
+    怎么评
+      确定性代码评分器
+      LLM-as-Judge
+      人工校准
+      离线回归 + 在线监控
+    用什么评
+      60+ 基准数据集
+        国内 25+
+        国外 40+
+      评测工具与框架
+    有哪些坑
+      数据污染
+      非确定性
+      成本三难
+      基准磨损
+```
+
+## ⚡ 一页速览
+
+**评测对象三层**：模型层（基座能力）→ 框架层（规划/工具编排）→ 系统层（端到端产品表现）。
+
+**评测内容五维**：结果质量、过程轨迹、可靠性（多次运行一致性）、成本（token/时延/步骤）、安全合规。
+
+**评分器优先级**：确定性代码检查 > LLM 评委（配 rubric）> 人工抽检。能用代码判的绝不用模型判。
+
+**可靠性关键区分**：
+
+- `pass@k` —— k 次里至少成 1 次（"能不能做到"）
+- `pass^k` —— k 次全部成功（"能不能每次都做到"，τ-bench 提出，生产环境更看重）
+
+**基准使用原则**（2026-12 现状）：
+
+- 编码：SWE-bench Verified 已于 2026-02 被 OpenAI 停止报告（污染），SWE-bench Pro 亦被发现约 30% 任务有问题 —— 分数需谨慎解读；
+- 客服/工具策略遵循：τ-bench / τ² / τ³ 系列仍是可靠性评测标杆；
+- 通用助理：GAIA 已饱和（榜首 94.35%），转向 GAIA-2（最佳 pass@1 约 42%）；
+- 中文场景：BrowseComp-ZH、xbench-DeepSearch、MMBench-GUI 等国内基准快速崛起，详见 [08 篇](docs/08-国内外Agent基准数据集.md)；
+- 没有任何公开基准同时控制住了污染、非确定性、成本三大威胁 —— **生产环境必须自建评测集**。
+
+## 🚀 快速上手建议
+
+1. 先定义任务的**可自动验证的成功标准**（终态检查），再考虑轨迹评分；
+2. 每个任务配**参考解**，跑不通参考解的任务 = 坏任务；
+3. 多轮重复运行（至少 4 次），报告 pass^k 和置信区间，而不是单次分数；
+4. LLM 评委必须按维度拆分 rubric、留 "unknown" 选项，并用人工标注子集校准；
+5. 记录每次运行的**成本**（token、时长、步骤数）作为一等指标。
+
+## 🤝 如何贡献
+
+欢迎补充新基准、更新基准状态、修正错误！请先阅读 [贡献指南](CONTRIBUTING.md)——小改动直接提 PR，新增基准建议先开 Issue 讨论。
+
+## 📌 引用
+
+如果本仓库对你的研究或工作有帮助，可以引用：
+
+```bibtex
+@misc{agent-evaluation-benchmark,
+  title  = {Agent Evaluation \& Benchmarks: Agent 评测方法与基准数据集总结},
+  author = {vipcong816},
+  year   = {2026},
+  url    = {https://github.com/vipcong816/agent-evaluation-benchmark}
+}
+```
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=vipcong816/agent-evaluation-benchmark&type=Date)](https://star-history.com/#vipcong816/agent-evaluation-benchmark&Date)
+
+## 📄 License
+
+本仓库内容采用 [CC BY 4.0](LICENSE) 协议：可自由分享与改编，需署名并保留链接。
+
+---
+
+*维护说明：本仓库为知识整理，基准现状有时效性，引用分数请以官方榜单为准。*
