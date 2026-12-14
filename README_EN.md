@@ -1,0 +1,117 @@
+# Agent Evaluation & Benchmarks
+
+**[中文](README.md)** | **English**
+
+[![Stars](https://img.shields.io/github/stars/vipcong816/agent-evaluation-benchmark?style=social)](https://github.com/vipcong816/agent-evaluation-benchmark/stargazers)
+[![Forks](https://img.shields.io/github/forks/vipcong816/agent-evaluation-benchmark?style=social)](https://github.com/vipcong816/agent-evaluation-benchmark/forks)
+[![Last Commit](https://img.shields.io/github/last-commit/vipcong816/agent-evaluation-benchmark)](https://github.com/vipcong816/agent-evaluation-benchmark/commits/master)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+> A curated, continuously-updated summary of **AI agent (LLM agent) evaluation methods**, plus a panorama of **60+ agent benchmarks** from Chinese and international teams: what to measure, how to measure, what to measure with, and what can go wrong.
+> Verified up to **Dec 2026**. If this helps you, a ⭐ is appreciated.
+>
+> 📌 Note: the full documents under `docs/` are currently in **Simplified Chinese**; this page is the English overview. English translations of the docs are on the roadmap — contributions welcome.
+
+## 🔥 News
+
+- **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
+- **[2026-12-14]** Added [08 - Chinese & International Agent Benchmarks](docs/08-国内外Agent基准数据集.md): a panorama of 60+ benchmarks (25+ from Chinese teams, 40+ international) with institution, size, scoring method, and a quick-pick table.
+- **[2026-12-14]** Initial release: docs 01–07, the evaluation methodology series (overview / metrics / benchmark deep-dives / methodology / tools / best practices / references).
+
+## 📖 Contents
+
+| Doc | Summary |
+| --- | --- |
+| [01 Overview (中文)](docs/01-评测概述.md) | 🧭 What agent evaluation is, how it differs from static LLM evals, why it's hard, and the three evaluation layers |
+| [02 Dimensions & Metrics (中文)](docs/02-评测维度与指标.md) | 📏 Capability dimensions; outcome / trajectory / reliability / cost / safety metrics; pass@k vs pass^k |
+| [03 Mainstream Benchmarks (中文)](docs/03-主流评测基准.md) | 🔍 Deep-dives: SWE-bench family, τ-bench family, GAIA / GAIA-2, WebArena, OSWorld, Terminal-Bench (status as of 2026-12) |
+| [08 Benchmark Panorama (中文)](docs/08-国内外Agent基准数据集.md) | 🗂️ **60+ benchmarks**, Chinese & international, grouped by capability domain, with a selection cheat-sheet |
+| [04 Methodology (中文)](docs/04-评测方法学.md) | 🧪 Outcome vs trajectory evals, deterministic graders, LLM-as-a-Judge, human graders, offline vs online |
+| [05 Tools & Frameworks (中文)](docs/05-评测工具与框架.md) | 🛠️ LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo — comparison and selection advice |
+| [06 Challenges & Best Practices (中文)](docs/06-挑战与最佳实践.md) | ⚠️ The contamination / non-determinism / cost trilemma, benchmark wear-out, judge bias, a practical checklist |
+| [07 References (中文)](docs/07-参考资料.md) | 📚 Surveys, papers, official docs and engineering blogs |
+
+## 🗺️ Knowledge Map
+
+```mermaid
+mindmap
+  root((Agent Evaluation))
+    What to measure
+      Outcome quality
+      Trajectory quality
+      Reliability pass@k / pass^k
+      Cost tokens / latency / steps
+      Safety
+    How to measure
+      Deterministic graders
+      LLM-as-a-Judge
+      Human calibration
+      Offline regression + online monitoring
+    What to measure with
+      60+ benchmarks
+        Chinese teams 25+
+        International 40+
+      Eval tools and frameworks
+    Common pitfalls
+      Data contamination
+      Non-determinism
+      Cost trilemma
+      Benchmark wear-out
+```
+
+## ⚡ TL;DR
+
+**Three evaluation layers**: model → framework (planning/tool orchestration) → system (end-to-end product).
+
+**Five metric families**: outcome, trajectory, reliability (across repeated runs), cost (tokens/latency/steps), safety.
+
+**Grader priority**: deterministic code checks > LLM judges (with rubrics) > human spot-checks. Never use a model to grade what code can grade.
+
+**Reliability essentials**:
+
+- `pass@k` — at least one success in k runs ("can it ever do it")
+- `pass^k` — all k runs succeed ("does it do it every time", coined by τ-bench; what production cares about)
+
+**Benchmark rules of thumb** (as of 2026-12):
+
+- Coding: OpenAI stopped reporting SWE-bench Verified in Feb 2026 (contamination); ~30% of SWE-bench Pro tasks are broken — read scores with caution;
+- Policy-bound tool use / customer service: the τ-bench / τ² / τ³ family remains the reliability gold standard;
+- General assistants: GAIA is saturated (94.35% top score) → GAIA-2 (best pass@1 ≈ 42%);
+- Chinese scenarios: domestic benchmarks are rising fast — BrowseComp-ZH, xbench-DeepSearch, MMBench-GUI, WideSearch, etc. (see doc 08);
+- No public benchmark jointly controls contamination, non-determinism, and cost — **you must build your own eval set for production**.
+
+## 🚀 Quick Start
+
+1. Define an **automatically verifiable success criterion** (final-state check) before any trajectory scoring;
+2. Give every task a **reference solution** — a task that fails its own reference solution is a broken task;
+3. Run ≥4 independent trials per task; report pass^k and confidence intervals, never a single-run score;
+4. Split LLM-judge rubrics into per-dimension calls, allow an "unknown" escape, and calibrate against a human-labeled subset;
+5. Track **cost** (tokens, wall time, step count) as a first-class metric.
+
+## 🤝 Contributing
+
+Additions and corrections are welcome — new benchmarks, status updates, fixes. Please read the [contributing guide](CONTRIBUTING.md) first (Chinese): small fixes via PR directly; for new benchmarks, open an issue first.
+
+## 📌 Citation
+
+```bibtex
+@misc{agent-evaluation-benchmark,
+  title  = {Agent Evaluation \& Benchmarks: A Summary of Agent Evaluation Methods and Benchmark Datasets},
+  author = {vipcong816},
+  year   = {2026},
+  url    = {https://github.com/vipcong816/agent-evaluation-benchmark}
+}
+```
+
+## ⭐ Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=vipcong816/agent-evaluation-benchmark&type=Date)](https://star-history.com/#vipcong816/agent-evaluation-benchmark&Date)
+
+## 📄 License
+
+Content is licensed under [CC BY 4.0](LICENSE): free to share and adapt with attribution.
+
+---
+
+*Disclaimer: this is a knowledge curation. Benchmark status is time-sensitive — always check the official leaderboards for current numbers.*
