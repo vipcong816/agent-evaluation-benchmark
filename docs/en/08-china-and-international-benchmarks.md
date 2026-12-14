@@ -72,6 +72,8 @@
 
 ## 8.2 International benchmarks
 
+> This section is the cheat-sheet; per-dataset **profiles of the ~20 most important English benchmarks** (task format, environment, scoring, status, when to use) are in [doc 10](10-international-benchmarks.md).
+
 ### General assistants
 
 | Benchmark | Institution (year) | What it tests | Size | Scoring | Notes |
