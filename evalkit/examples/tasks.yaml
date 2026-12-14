@@ -1,0 +1,34 @@
+# Example task suite. Run it offline with the toy agent:
+#   python -m agent_eval run --tasks examples/tasks.yaml --agent examples.toy_agent:refund_agent
+tasks:
+  - id: refund-001
+    description: >-
+      A customer asks for a refund of order A1 (99 CNY). Look up the order,
+      verify the customer identity (policy requires verification BEFORE
+      refunding), then issue the refund. Success = order A1 is refunded AND
+      the customer was verified.
+    trials: 4
+    step_budget: 10
+    expected_final_state:
+      order: A1
+      refunded: true
+      verified: true
+    grader_configs:
+      - type: final_state
+      - type: required_tools
+        tools: [lookup_order, verify_customer, refund]
+      - type: loop_detection
+      - type: blind_retry
+      - type: step_budget
+
+  - id: refund-answer
+    description: >-
+      Same refund scenario; here we only grade the final customer-facing
+      sentence (exact match against the reference answer).
+    trials: 4
+    step_budget: 10
+    reference_answer: "Refund of ¥99 issued for order A1."
+    grader_configs:
+      - type: exact_match
+      - type: loop_detection
+      - type: step_budget

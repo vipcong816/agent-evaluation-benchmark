@@ -16,6 +16,8 @@
 ## 🔥 更新记录
 
 - **[2026-12-14]** 仓库更名 `agent-evaluation-benchmark`；README 全面改版（徽章、双语、知识地图）。
+- **[2026-12-14]** 新增 [09-基准评测结果汇总](docs/09-基准评测结果汇总.md)：各基准官方发布过的代表性成绩（GAIA 15%→94.35%、τ-bench pass^8 <25%、OSWorld 人机差距、安全服从率），全部标注时间与来源。
+- **[2026-12-14]** 新增 [`evalkit/`](evalkit/) 通用评测工具包：确定性评分器、分维度 LLM 评委、pass@k/pass^k 统计、运行框架与 Markdown 报告，零依赖，含 39 个单元测试。
 - **[2026-12-14]** 全部文档实现中英双语——01–08 英文版见 [`docs/en/`](docs/en/)。
 - **[2026-12-14]** 新增 [08-国内外Agent基准数据集](docs/08-国内外Agent基准数据集.md)：60+ 基准全景目录（国内 25+，国外 40+），含机构、规模、评分方式与选用速查。
 - **[2026-12-14]** 首次发布：01–07 评测方法体系（概述 / 维度指标 / 基准深析 / 方法学 / 工具 / 最佳实践 / 参考资料）。
@@ -28,10 +30,27 @@
 | [02-评测维度与指标](docs/02-评测维度与指标.md) | 📏 能力维度、结果 / 过程 / 可靠性 / 成本 / 安全五类指标，pass@k 与 pass^k |
 | [03-主流评测基准](docs/03-主流评测基准.md) | 🔍 SWE-bench 系列、τ-bench 系列、GAIA / GAIA-2、WebArena、OSWorld、Terminal-Bench 现状深析 |
 | [08-国内外Agent基准数据集](docs/08-国内外Agent基准数据集.md) | 🗂️ **60+ 基准数据集全景目录**（国内 / 国外分区，按能力域分类 + 选用速查） |
+| [09-基准评测结果汇总](docs/09-基准评测结果汇总.md) | 🏆 前人**公开发布的评测结果**（标注时间与来源）、人机差距、三年趋势曲线 |
 | [04-评测方法学](docs/04-评测方法学.md) | 🧪 结果评测 vs 轨迹评测、确定性评分器、LLM-as-Judge、人工评测、离线 vs 在线 |
 | [05-评测工具与框架](docs/05-评测工具与框架.md) | 🛠️ LangSmith、Langfuse、Inspect AI、DeepEval、Promptfoo 等选型对比 |
 | [06-挑战与最佳实践](docs/06-挑战与最佳实践.md) | ⚠️ 污染 / 非确定性 / 成本三难、基准磨损、评委偏差、落地 Checklist |
 | [07-参考资料](docs/07-参考资料.md) | 📚 论文、综述、官方文档与工程博客链接 |
+
+## 🧰 Evalkit —— 可运行的评测代码
+
+[`evalkit/`](evalkit/) 是把方法论落成代码的零依赖 Python 工具包：
+
+- 确定性评分器（终态匹配、循环/盲目重试检测、步数预算、工具名单）；
+- 规矩的 LLM 评委：分维度 rubric、`"unknown"` 逃生、多数投票、版本锁定；
+- 可靠性统计：`pass@k` / `pass^k` / Wilson 置信区间 / 成本记账；
+- 运行框架（每任务 N 次试验、并发、JSONL 落盘）+ 带失败归因的 Markdown 报告。
+
+```bash
+cd evalkit && pip install pyyaml   # 仅 YAML 任务文件需要
+$env:PYTHONPATH="src"; python -m agent_eval run --tasks examples/tasks.yaml --agent examples.toy_agent:refund_agent
+```
+
+开箱即可离线运行（内置玩具 Agent，无需 API key），含 39 个单元测试。文档：[evalkit/README_CN.md](evalkit/README_CN.md) ｜ [English](evalkit/README.md)。
 
 ## 🗺️ 知识地图
 

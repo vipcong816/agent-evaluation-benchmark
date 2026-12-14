@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-evalkit"
+version = "0.1.0"
+description = "Minimal, zero-dependency toolkit for evaluating LLM agents: deterministic graders, LLM-as-judge, pass@k/pass^k stats, harness and reports."
+readme = "README.md"
+license = { text = "CC-BY-4.0" }
+requires-python = ">=3.10"
+keywords = ["llm", "agent", "evaluation", "benchmark", "llm-as-judge"]
+authors = [{ name = "vipcong816" }]
+
+[project.optional-dependencies]
+yaml = ["pyyaml"]
+dev = ["pytest", "pyyaml"]
+
+[project.scripts]
+agent-eval = "agent_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-dir]
+"" = "src"

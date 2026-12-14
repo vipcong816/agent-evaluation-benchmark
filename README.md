@@ -16,6 +16,8 @@
 ## 🔥 News
 
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
+- **[2026-12-14]** Added [09 - Benchmark Results at a Glance](docs/en/09-benchmark-results.md): published results across major benchmarks (GAIA 15%→94.35%, τ-bench pass^8 <25%, OSWorld vs humans, safety compliance rates), each dated and sourced.
+- **[2026-12-14]** Added [`evalkit/`](evalkit/): a zero-dependency Python toolkit implementing the methodology — deterministic graders, per-dimension LLM judge, pass@k/pass^k stats, harness + markdown reports, with 39 unit tests.
 - **[2026-12-14]** All documents are now bilingual — English versions of docs 01–08 live under [`docs/en/`](docs/en/).
 - **[2026-12-14]** Added [08 - Chinese & International Agent Benchmarks](docs/en/08-china-and-international-benchmarks.md): a panorama of 60+ benchmarks (25+ from Chinese teams, 40+ international) with institution, size, scoring method, and a quick-pick table.
 - **[2026-12-14]** Initial release: docs 01–07, the evaluation methodology series (overview / metrics / benchmark deep-dives / methodology / tools / best practices / references).
@@ -28,10 +30,27 @@
 | [02 Dimensions & Metrics](docs/en/02-dimensions-and-metrics.md) | 📏 Capability dimensions; outcome / trajectory / reliability / cost / safety metrics; pass@k vs pass^k |
 | [03 Mainstream Benchmarks](docs/en/03-mainstream-benchmarks.md) | 🔍 Deep-dives: SWE-bench family, τ-bench family, GAIA / GAIA-2, WebArena, OSWorld, Terminal-Bench (status as of 2026-12) |
 | [08 Benchmark Panorama](docs/en/08-china-and-international-benchmarks.md) | 🗂️ **60+ benchmarks**, Chinese & international, grouped by capability domain, with a selection cheat-sheet |
+| [09 Benchmark Results](docs/en/09-benchmark-results.md) | 🏆 Prior **published results** on major benchmarks (dated & sourced), human–agent gaps, 3-year trend lines |
 | [04 Methodology](docs/en/04-methodology.md) | 🧪 Outcome vs trajectory evals, deterministic graders, LLM-as-a-Judge, human graders, offline vs online |
 | [05 Tools & Frameworks](docs/en/05-tools-and-frameworks.md) | 🛠️ LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo — comparison and selection advice |
 | [06 Challenges & Best Practices](docs/en/06-challenges-and-best-practices.md) | ⚠️ The contamination / non-determinism / cost trilemma, benchmark wear-out, judge bias, a practical checklist |
 | [07 References](docs/en/07-references.md) | 📚 Surveys, papers, official docs and engineering blogs |
+
+## 🧰 Evalkit — runnable code
+
+[`evalkit/`](evalkit/) is a zero-dependency Python toolkit that turns the methodology into code:
+
+- deterministic graders (final-state, loop/blind-retry detection, budgets, tool lists);
+- LLM-as-a-Judge: per-dimension rubrics, `"unknown"` escape, majority voting, version pinning;
+- reliability stats: `pass@k` / `pass^k` / Wilson CI / cost accounting;
+- harness (N trials, concurrency, JSONL logs) + markdown reports with failure taxonomy.
+
+```bash
+cd evalkit && pip install pyyaml   # only needed for YAML task files
+PYTHONPATH=src python -m agent_eval run --tasks examples/tasks.yaml --agent examples.toy_agent:refund_agent
+```
+
+Runs offline out of the box (toy agent, no API key); 39 unit tests included. Docs: [evalkit/README.md](evalkit/README.md) ｜ [中文](evalkit/README_CN.md).
 
 ## 🗺️ Knowledge Map
 
