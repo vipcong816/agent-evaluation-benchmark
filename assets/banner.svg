@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#30363d" stroke-width="2"/>
+  <text x="60" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="50" font-weight="700" fill="#f0f6fc">Agent Evaluation &amp; Benchmarks</text>
+  <text x="60" y="152" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#8b949e">Agent ÄK¹ÕúÆpnÆÄÀH · HÄ · (ÀHÄ · 	ê›Q</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="21">
+    <rect x="60" y="196" width="216" height="48" rx="24" fill="#1f6feb22" stroke="#1f6feb" stroke-width="1.5"/>
+    <text x="168" y="227" text-anchor="middle" fill="#58a6ff">60+ benchmarks</text>
+    <rect x="296" y="196" width="156" height="48" rx="24" fill="#23863622" stroke="#238636" stroke-width="1.5"/>
+    <text x="374" y="227" text-anchor="middle" fill="#3fb950">EN · -‡</text>
+    <rect x="472" y="196" width="176" height="48" rx="24" fill="#9e6a0322" stroke="#d29922" stroke-width="1.5"/>
+    <text x="560" y="227" text-anchor="middle" fill="#e3b341">evalkit code</text>
+    <rect x="668" y="196" width="228" height="48" rx="24" fill="#8957e522" stroke="#8957e5" stroke-width="1.5"/>
+    <text x="782" y="227" text-anchor="middle" fill="#bc8cff">updated 2026-12</text>
+    <rect x="916" y="196" width="224" height="48" rx="24" fill="#f8514922" stroke="#f85149" stroke-width="1.5"/>
+    <text x="1028" y="227" text-anchor="middle" fill="#ff7b72">prior results</text>
+  </g>
+</svg>

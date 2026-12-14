@@ -1,3 +1,5 @@
+![Agent Evaluation & Benchmarks — 60+ benchmarks, bilingual, evalkit code, updated 2026-12](assets/banner.svg)
+
 # Agent Evaluation & Benchmarks
 
 **English** | **[中文](README_CN.md)**
@@ -7,8 +9,10 @@
 [![Last Commit](https://img.shields.io/github/last-commit/vipcong816/agent-evaluation-benchmark)](https://github.com/vipcong816/agent-evaluation-benchmark/commits/master)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![evalkit tests](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml/badge.svg)](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml)
 
 > A curated, continuously-updated summary of **AI agent (LLM agent) evaluation methods**, plus a panorama of **60+ agent benchmarks** from Chinese and international teams: what to measure, how to measure, what to measure with, and what can go wrong.
+> **The only bilingual (EN/中文) tracker covering both Chinese and international agent benchmarks — with runnable code ([`evalkit/`](evalkit/)) and [published results](docs/en/09-benchmark-results.md).**
 > Verified up to **Dec 2026**. If this helps you, a ⭐ is appreciated.
 >
 > 📌 All documents are bilingual: English versions under [`docs/en/`](docs/en/), Chinese versions under [`docs/`](docs/) (Chinese entry point: [README_CN.md](README_CN.md)).

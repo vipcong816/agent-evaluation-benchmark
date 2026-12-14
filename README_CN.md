@@ -1,3 +1,5 @@
+![Agent Evaluation & Benchmarks — 60+ benchmarks, bilingual, evalkit code, updated 2026-12](assets/banner.svg)
+
 # Agent 评测方法与基准数据集（Agent Evaluation & Benchmarks）
 
 **[English](README.md)** | **中文**
@@ -7,8 +9,10 @@
 [![Last Commit](https://img.shields.io/github/last-commit/vipcong816/agent-evaluation-benchmark)](https://github.com/vipcong816/agent-evaluation-benchmark/commits/master)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![evalkit tests](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml/badge.svg)](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml)
 
 > 系统梳理 AI Agent（LLM Agent）的**评测方法** + 收录国内外 **60+ 个 Agent 基准数据集**全景：评什么、怎么评、用什么评、有哪些坑。
+> **唯一同时覆盖国内与国外 Agent 基准的中英双语总结——附带可运行代码（[`evalkit/`](evalkit/)）与[前人评测结果](docs/09-基准评测结果汇总.md)。**
 > 内容持续更新，当前核验至 **2026-12**。觉得有用欢迎 ⭐ Star。
 >
 > 📌 全部文档中英双语：中文版在 [`docs/`](docs/)，英文版在 [`docs/en/`](docs/en/)。
