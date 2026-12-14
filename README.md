@@ -21,6 +21,7 @@ Agent（能感知环境、规划、调用工具、多步执行的 LLM 系统）�
 | [01-评测概述](docs/01-评测概述.md) | 什么是 Agent 评测、与传统 LLM 评测的区别、难点与评测分层 |
 | [02-评测维度与指标](docs/02-评测维度与指标.md) | 能力维度、结果 / 过程 / 可靠性 / 成本 / 安全五类指标，pass@k 与 pass^k |
 | [03-主流评测基准](docs/03-主流评测基准.md) | SWE-bench 系列、τ-bench 系列、GAIA / GAIA-2、WebArena、OSWorld、Terminal-Bench 等现状（2026-12） |
+| [08-国内外Agent基准数据集](docs/08-国内外Agent基准数据集.md) | 国内外 60+ Agent benchmark 数据集全景目录：按能力域分类，含机构、规模、评分方式与选用速查 |
 | [04-评测方法学](docs/04-评测方法学.md) | 结果评测 vs 轨迹评测、确定性评分器、LLM-as-Judge、人工评测、离线 vs 在线 |
 | [05-评测工具与框架](docs/05-评测工具与框架.md) | LangSmith、Langfuse、Inspect AI、DeepEval、Promptfoo 等选型对比 |
 | [06-挑战与最佳实践](docs/06-挑战与最佳实践.md) | 污染 / 非确定性 / 成本三难、基准磨损、评委偏差、落地 Checklist |
