@@ -20,6 +20,7 @@
 ## 🔥 News
 
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
+- **[2026-12-15]** Added [13 - Benchmarks by Industry](docs/en/13-industry-vertical-benchmarks.md) (coverage grades + whitespace build advice); README TOC rebuilt as a grouped, section-detailed map.
 - **[2026-12-15]** New analysis: [where Chinese models stand on agent tasks](docs/en/09-benchmark-results.md) in doc 09; [eval-tool popularity tiers](docs/en/05-tools-and-frameworks.md) in doc 05; [benchmark landscape analysis](docs/en/08-china-and-international-benchmarks.md) computed from `data/benchmarks.json` (yearly explosion, domain hotspots, half-life) in doc 08 §8.5; Chinese-leaderboard resources in [doc 07](docs/en/07-references.md).
 - **[2026-12-14]** Practitioner content upgrade: [11 - Judge Prompt Library](docs/en/11-judge-prompt-library.md) (copy-paste templates), [12 - Cheatsheet](docs/en/12-cheatsheet.md) (one-page reference), machine-readable [`data/benchmarks.json`](data/benchmarks.json) (83 entries), trend charts in [doc 09](docs/en/09-benchmark-results.md).
 - **[2026-12-14]** Added [10 - International Benchmarks in Detail](docs/en/10-international-benchmarks.md): per-dataset profiles of the ~20 most important English benchmarks (task format, environment, scoring, leaderboard status, when to use).
@@ -31,22 +32,29 @@
 
 ## 📖 Contents
 
-| Doc | Summary |
-| --- | --- |
-| [01 Overview](docs/en/01-overview.md) | 🧭 What agent evaluation is, how it differs from static LLM evals, why it's hard, and the three evaluation layers |
-| [02 Dimensions & Metrics](docs/en/02-dimensions-and-metrics.md) | 📏 Capability dimensions; outcome / trajectory / reliability / cost / safety metrics; pass@k vs pass^k |
-| [03 Mainstream Benchmarks](docs/en/03-mainstream-benchmarks.md) | 🔍 Deep-dives: SWE-bench family, τ-bench family, GAIA / GAIA-2, WebArena, OSWorld, Terminal-Bench (status as of 2026-12) |
-| [08 Benchmark Panorama](docs/en/08-china-and-international-benchmarks.md) | 🗂️ **60+ benchmarks**, Chinese & international, grouped by capability domain, with a selection cheat-sheet |
-| [09 Benchmark Results](docs/en/09-benchmark-results.md) | 🏆 Prior **published results** on major benchmarks (dated & sourced), human–agent gaps, 3-year trend lines |
-| [10 International Benchmarks in Detail](docs/en/10-international-benchmarks.md) | 🔬 Per-dataset profiles of the ~20 most important **English benchmarks**: task format, environment, scoring, status, when to use |
-| [11 Judge Prompt Library](docs/en/11-judge-prompt-library.md) | 🧾 Copy-paste **LLM judge prompt templates** (9 dimensions incl. grounding, false completion, safety) + usage rules |
-| [12 Cheatsheet](docs/en/12-cheatsheet.md) | ⚡ One-page **cheatsheet**: metrics, grader decision tree, benchmark quick-pick, launch checklist |
+**🧭 Methodology — how to evaluate agents**
 
-**Data**: machine-readable benchmark list — [`data/benchmarks.json`](data/benchmarks.json) ｜ [`data/benchmarks.csv`](data/benchmarks.csv) (83 entries, schema documented in [`data/README.md`](data/README.md)).
-| [04 Methodology](docs/en/04-methodology.md) | 🧪 Outcome vs trajectory evals, deterministic graders, LLM-as-a-Judge, human graders, offline vs online |
-| [05 Tools & Frameworks](docs/en/05-tools-and-frameworks.md) | 🛠️ LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo — comparison and selection advice |
-| [06 Challenges & Best Practices](docs/en/06-challenges-and-best-practices.md) | ⚠️ The contamination / non-determinism / cost trilemma, benchmark wear-out, judge bias, a practical checklist |
-| [07 References](docs/en/07-references.md) | 📚 Surveys, papers, official docs and engineering blogs |
+- **[01 Overview](docs/en/01-overview.md)** — the dependent-step test · 4 hard problems (non-determinism, attribution, equivalent paths, cost) · 3 evaluation layers · anatomy of a complete eval · where evals sit in the dev loop
+- **[02 Dimensions & Metrics](docs/en/02-dimensions-and-metrics.md)** — capability dimensions · outcome / trajectory / reliability / cost / safety metrics · pass@k vs pass^k · per-scenario metric cheat table
+- **[04 Methodology](docs/en/04-methodology.md)** — outcome vs trajectory evals · the three grader types · LLM-judge biases & mitigations · statistical rigor · offline vs online · task design · production evals
+- **[05 Tools & Frameworks](docs/en/05-tools-and-frameworks.md)** — tool comparison · popularity tiers (2026-12 stars) · trajectory-eval patterns · selection advice · minimal self-built pipeline
+- **[06 Challenges & Best Practices](docs/en/06-challenges-and-best-practices.md)** — contamination / non-determinism / cost trilemma · benchmark wear-out · judge failure modes · environment noise · the production gap · checklists · trends
+- **[07 References](docs/en/07-references.md)** — surveys · engineering guides · benchmark links · Chinese leaderboards & data resources
+
+**🗂️ Benchmarks & results — what to measure with, and what others achieved**
+
+- **[03 Mainstream Benchmarks](docs/en/03-mainstream-benchmarks.md)** — status quick-table · SWE-bench's rise & fall · τ-bench family & pass^k · GAIA saturation · web/OS benchmarks · safety · the 4-question checklist
+- **[08 Benchmark Panorama](docs/en/08-china-and-international-benchmarks.md)** — 83 datasets · Chinese teams: general / tool use / deep search / GUI & mobile / coding & data / industry / safety · international: 10 domains · quick-pick table · §8.5 landscape analysis
+- **[09 Benchmark Results](docs/en/09-benchmark-results.md)** — published scores by domain (coding, customer service, general, web/computer, deep research, mobile, planning, safety) · Chinese-model agent landscape (our analysis) · saturation & human-gap charts
+- **[10 International Benchmarks in Detail](docs/en/10-international-benchmarks.md)** — per-dataset profiles of ~20 major English benchmarks · selection summary
+- **[13 Benchmarks by Industry](docs/en/13-industry-vertical-benchmarks.md)** — software/IT · customer service & retail · medical · finance · legal · education · travel · workplace · research · safety · assistants & devices · whitespace & build advice
+
+**🧰 Practitioner toolkit — copy, run, reuse**
+
+- **[11 Judge Prompt Library](docs/en/11-judge-prompt-library.md)** — 9 copy-paste judge templates (goal completion, grounding, false completion, policy, pairwise, safety…) + 6 usage rules
+- **[12 Cheatsheet](docs/en/12-cheatsheet.md)** — metrics table · grader decision tree · benchmark quick-pick · judge rules · pre-launch checklist · 30-min quick start
+- **[`evalkit/`](evalkit/)** — zero-dependency Python toolkit: deterministic graders · per-dimension LLM judge · pass@k/pass^k/Wilson CI stats · harness + markdown reports (39 unit tests)
+- **[`data/`](data/)** — machine-readable benchmark list: [`benchmarks.json`](data/benchmarks.json) ｜ [`benchmarks.csv`](data/benchmarks.csv) (83 entries, schema in [`data/README.md`](data/README.md))
 
 ## 🧰 Evalkit — runnable code
 
