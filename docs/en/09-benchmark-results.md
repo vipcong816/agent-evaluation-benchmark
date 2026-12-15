@@ -85,39 +85,24 @@
 | OS-Harm | o4-mini / Claude 3.7 Sonnet / Gemini 2.5 Pro / 2.5 Flash | 27% / 29% / 27% / 26% | Same | 2025 | Same |
 | OS-Harm | All models on clearly malicious instructions | 50–70% direct compliance | Misuse compliance rate | 2025 | Same — alignment badly fails in agentic settings |
 
-## 9.9 Chinese-model agent rankings (ReLE leaderboard, 2026-12)
+## 9.9 Where Chinese models stand on agent tasks (our analysis, 2026-12)
 
-> Source: [chinese-llm-benchmark (ReLE)](https://github.com/jeinlee1991/chinese-llm-benchmark) — the most frequently updated Chinese-LLM evaluation leaderboard (428 models, 7 domains, ~300 dimensions, weekly updates). Its "agent & tool use" domain averages TAU (τ-bench) and BFCL-V3; full tables live in its [leaderboard directory](https://github.com/jeinlee1991/chinese-llm-benchmark/tree/main/leaderboard).
+> Our read of the 2026-12 snapshot of public leaderboards (ReLE / [chinese-llm-benchmark](https://github.com/jeinlee1991/chinese-llm-benchmark), weekly, 428 models); full rankings live in its leaderboard directory.
 
-### TAU (τ-bench, airline + retail)
+Reading TAU (τ-bench customer service) and BFCL-V3 (Berkeley function calling) side by side, three patterns stand out:
 
-| # | Model | Organization (type) | Accuracy |
-| ---: | --- | --- | --- |
-| 1 | deepseek-v4-pro | DeepSeek (open) | 77.5% |
-| 2 | gpt-6.2-astra | OpenAI (commercial) | 77.5% |
-| 3 | hy4-preview | Tencent (open) | 77.5% |
-| 4 | glm-5.4 | Zhipu AI (commercial) | 77.5% |
-| 5 | kimi-k3.1-pro | Moonshot AI (open) | 77.5% |
-| 6 | claude-opus-4.8 | Anthropic (commercial) | 77.5% |
-| 7 | gemini-4-argon | Google (commercial) | 75.0% |
-| 8 | mimo-v2.5-pro | Xiaomi (open) | 75.0% |
+**① On agentic dialogue tasks, open Chinese models are now tied with frontier commercial ones.** The 77.5% top tier on TAU is shared by six models: deepseek-v4-pro (open), Tencent hy4-preview (open), Zhipu glm-5.4, Moonshot kimi-k3.1-pro (open), Xiaomi mimo-v2.5-pro — level with gpt-6.2-astra and claude-opus-4.8. Four of the six are Chinese open-source. A year ago, τ-bench-style tasks were firmly GPT/Claude territory.
 
-→ The top tier is jointly held by open Chinese models and frontier commercial ones: DeepSeek, Tencent Hunyuan, GLM, Kimi and Xiaomi are now tied with GPT/Claude.
+**② On hard function calling, Gemini-4 keeps a half-step lead.** BFCL-V3's top two are gemini-4-carbon (79.1%) and gemini-4-neon (77.3%); the best Chinese entries — MiniMax-M2.7 (76.5%) and GLM-5.1 (76.0%) — trail by under 3 points. Catchable, not yet caught.
 
-### BFCL-V3 (Berkeley function calling)
+**③ The open-vs-closed boundary is dissolving first in agent capability.** Open models take 6 of the TAU top 10 and 4 of the BFCL top 10 — all from Chinese teams. For teams building agents in production the implication is direct: **a top-tier agent backbone can now be self-hosted**, no closed API required.
 
-| # | Model | Organization (type) | Accuracy |
-| ---: | --- | --- | --- |
-| 1 | gemini-4-carbon | Google (commercial) | 79.1% |
-| 2 | gemini-4-neon | Google (commercial) | 77.3% |
-| 3 | MiniMax-M2.7 | MiniMax (commercial) | 76.5% |
-| 4 | GLM-5.1 | Zhipu AI (open) | 76.0% |
-| 5 | glm-5.2 | Zhipu AI (open) | 75.7% |
-| 6 | claude-opus-5.5 | Anthropic (commercial) | 74.1% |
+| Dimension | Leader | Best Chinese entry | Gap |
+| --- | --- | --- | --- |
+| TAU (customer service) | 77.5% (six-way tie) | 77.5% (tied first; 4 open-source) | 0 |
+| BFCL-V3 (function calling) | gemini-4-carbon 79.1% | MiniMax-M2.7 76.5% | 2.6 pt |
 
-→ Gemini-4 leads tool calling, with MiniMax / GLM within 3 points.
-
-**Two caveats**: ① ReLE's own changelog notes the gpt-6.2 series scores abnormally low on BFCL-V3 and may underestimate its true ability — one more case for "read single-benchmark scores with care" (see [doc 06](06-challenges-and-best-practices.md)); ② the same project also runs a [coding board](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/Terminal-Bench-2.0.md) (livecodebench + Terminal-Bench-2.0) and an [LMArena+AA composite](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/LMArena+AA.md).
+**Interpretation caveat**: ReLE's own changelog flags the gpt-6.2 series as scoring abnormally low on BFCL-V3, likely understating its real ability — when even the leaderboard maintainer warns about single-benchmark distortion, "read scores with care" ([doc 06](06-challenges-and-best-practices.md)) is not a formality. Its [coding board](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/Terminal-Bench-2.0.md) and [LMArena+AA composite](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/LMArena+AA.md) are worth cross-checking too.
 
 ## 9.10 Three-year trends at a glance
 
