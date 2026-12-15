@@ -1,0 +1,55 @@
+# Agent Evaluation & Benchmarks
+
+> Bilingual (English / 中文) knowledge base and toolkit for evaluating AI agents (LLM agents): what to measure, how to measure it, which benchmark to use, and what can go wrong. Covers 90+ agent benchmarks from Chinese and international teams, published results, copy-paste LLM-as-a-judge prompts, and a zero-dependency Python eval harness. Maintained through 2026-12; methodology sources are from 2026 onward.
+>
+> 中英双语的 AI Agent 评测知识库与工具包：评什么、怎么评、用什么基准评、有哪些坑。收录国内外 90+ Agent 基准、前人评测结果、复制即用的 LLM 评委提示词，以及零依赖 Python 评测工具包。
+
+Repository: https://github.com/vipcong816/agent-evaluation-benchmark
+License: CC BY 4.0
+
+## What this repository is
+
+- Not a model and not a leaderboard: a curated, sourced reference for agent evaluation practice.
+- Distinctive coverage: Chinese-team benchmarks rarely collected in English lists (AgentBench, ToolBench, BrowseComp-ZH, xbench, MMBench-GUI, ChinaTravel, WideSearch) side by side with international ones (SWE-bench, Terminal-Bench, tau-bench, GAIA, WebArena, OSWorld, BFCL).
+- All benchmark entries are timestamped; a machine-readable list lives in data/benchmarks.json (91 entries).
+
+## English docs
+
+- [Evaluation overview](docs/en/01-overview.md): dependent-step test, why agent evals differ from static LLM evals
+- [Dimensions and metrics](docs/en/02-dimensions-and-metrics.md): outcome, trajectory, reliability, cost, safety; pass@k vs pass^k
+- [Mainstream benchmarks](docs/en/03-mainstream-benchmarks.md): SWE-bench wear-out, tau-bench and pass^k, GAIA saturation, status as of 2026-12
+- [Methodology](docs/en/04-methodology.md): deterministic graders, LLM-as-a-judge, human calibration, offline vs online
+- [Tools and frameworks](docs/en/05-tools-and-frameworks.md): LangSmith, Langfuse, Inspect AI, DeepEval, Promptfoo, popularity tiers
+- [Challenges and best practices](docs/en/06-challenges-and-best-practices.md): contamination, non-determinism, cost trilemma, checklists
+- [Benchmark panorama, 91 datasets](docs/en/08-china-and-international-benchmarks.md): Chinese and international, grouped by capability, with landscape analysis
+- [Published results](docs/en/09-benchmark-results.md): sourced scores, human-agent gaps, Chinese-model agent landscape
+- [International benchmarks in detail](docs/en/10-international-benchmarks.md): per-dataset profiles of the major English benchmarks
+- [Judge prompt library](docs/en/11-judge-prompt-library.md): 9 copy-paste LLM-as-a-judge templates
+- [Cheatsheet](docs/en/12-cheatsheet.md): one-page reference
+- [Benchmarks by industry](docs/en/13-industry-vertical-benchmarks.md): 12 verticals plus whitespace analysis
+- [2026 timeline](docs/en/14-2026-timeline.md): month-by-month events and four trends of 2026
+
+## 中文文档
+
+- [评测概述](docs/01-评测概述.md)
+- [评测维度与指标](docs/02-评测维度与指标.md)
+- [主流评测基准](docs/03-主流评测基准.md)
+- [评测方法学](docs/04-评测方法学.md)
+- [评测工具与框架](docs/05-评测工具与框架.md)
+- [挑战与最佳实践](docs/06-挑战与最佳实践.md)
+- [国内外 Agent 基准数据集](docs/08-国内外Agent基准数据集.md)
+- [基准评测结果汇总](docs/09-基准评测结果汇总.md)
+- [英文基准数据集详解](docs/10-英文基准数据集详解.md)
+- [LLM 评委提示词模板库](docs/11-LLM评委提示词模板库.md)
+- [评测速查手册](docs/12-评测速查手册.md)
+- [分行业 Agent 基准](docs/13-分行业Agent基准.md)
+- [2026 评测大事记](docs/14-2026评测大事记.md)
+
+## Code and data
+
+- [evalkit](evalkit/README.md): zero-dependency Python harness (Python >= 3.10) — deterministic graders, per-dimension LLM judge with an "unknown" escape and majority voting, pass@k / pass^k / Wilson confidence intervals, JSONL logging, markdown reports. 39 unit tests.
+- [data/benchmarks.json](data/benchmarks.json) and [data/benchmarks.csv](data/benchmarks.csv): 91 benchmarks with origin, institution, year, domain, size, metric, status, url.
+
+## Keywords
+
+agent evaluation, agent benchmark, LLM agent evaluation, AI agent 评测, Agent 基准, SWE-bench, Terminal-Bench, tau-bench, pass^k, GAIA, WebArena, OSWorld, BFCL, BrowseComp-ZH, xbench, MMBench-GUI, LLM-as-a-judge, 工具调用评测, 轨迹评测

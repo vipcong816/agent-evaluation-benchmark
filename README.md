@@ -21,6 +21,7 @@
 ## 🔥 News
 
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
+- **[2026-12-15]** AI-discoverability pass: added [`CITATION.cff`](CITATION.cff) (GitHub citation widget) and [`llms.txt`](llms.txt) (LLM-readable project summary); description and topics tuned to search phrases like "agent evaluation benchmark".
 - **[2026-12-15]** 2026-freshness pass: added [14 - 2026 Timeline](docs/en/14-2026-timeline.md); the **December benchmark wave** (AutomationBench 1.5, PSIVal, Cooperation Bench, AA-CalendarBench, FrontierCS 2, QualsBench, CoworkerBench, Horizon-SRE) into [doc 08](docs/en/08-china-and-international-benchmarks.md) + [doc 09](docs/en/09-benchmark-results.md) + `data/` (91 entries); [freshness policy](docs/en/07-references.md) formalized — all methodology sources from 2026+.
 - **[2026-12-15]** Added [13 - Benchmarks by Industry](docs/en/13-industry-vertical-benchmarks.md) (coverage grades + whitespace build advice); README TOC rebuilt as a grouped, section-detailed map.
 - **[2026-12-15]** New analysis: [where Chinese models stand on agent tasks](docs/en/09-benchmark-results.md) in doc 09; [eval-tool popularity tiers](docs/en/05-tools-and-frameworks.md) in doc 05; [benchmark landscape analysis](docs/en/08-china-and-international-benchmarks.md) computed from `data/benchmarks.json` (yearly explosion, domain hotspots, half-life) in doc 08 §8.5; Chinese-leaderboard resources in [doc 07](docs/en/07-references.md).
@@ -146,6 +147,8 @@ Additions and corrections are welcome — new benchmarks, status updates, fixes.
   url    = {https://github.com/vipcong816/agent-evaluation-benchmark}
 }
 ```
+
+Machine-readable citation (enables GitHub's "Cite this repository" button): [`CITATION.cff`](CITATION.cff). LLM-readable project summary: [`llms.txt`](llms.txt).
 
 ## ⭐ Star History
 

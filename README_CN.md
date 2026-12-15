@@ -21,6 +21,7 @@
 ## 🔥 更新记录
 
 - **[2026-12-14]** 仓库更名 `agent-evaluation-benchmark`；README 全面改版（徽章、双语、知识地图）。
+- **[2026-12-15]** AI 可发现性优化：新增 [`CITATION.cff`](CITATION.cff)（GitHub 引用按钮）与 [`llms.txt`](llms.txt)（供 LLM 阅读的项目摘要）；仓库描述与 topics 对齐 “agent evaluation benchmark” 等检索词。
 - **[2026-12-15]** 2026 时效性优化：新增 [14-2026评测大事记](docs/14-2026评测大事记.md)；**12 月新基准潮**（AutomationBench 1.5、PSIVal、Cooperation Bench、AA-CalendarBench、FrontierCS 2、QualsBench、CoworkerBench、Horizon-SRE）入 [08 篇](docs/08-国内外Agent基准数据集.md) + [09 篇](docs/09-基准评测结果汇总.md) + `data/`（91 条）；确立[时效政策](docs/07-参考资料.md)——方法论资料全部来自 2026 年及以后。
 - **[2026-12-15]** 新增 [13-分行业Agent基准](docs/13-分行业Agent基准.md)（行业覆盖度评级 + 空白行业自建建议）；主页目录重构为分组多级详目。
 - **[2026-12-15]** 新增分析：[中文大模型的 Agent 能力观察](docs/09-基准评测结果汇总.md)入 09 篇；[评测工具热度梯队分析](docs/05-评测工具与框架.md)入 05 篇；基于 `data/benchmarks.json` 实算的 [基准数据格局分析](docs/08-国内外Agent基准数据集.md)（年度爆发、赛道冷热、半衰期）入 08 篇 8.5 节；中文榜单资源入 07 篇。
@@ -148,6 +149,8 @@ mindmap
   url    = {https://github.com/vipcong816/agent-evaluation-benchmark}
 }
 ```
+
+机器可读引用（GitHub 会据此显示 “Cite this repository” 按钮）：[`CITATION.cff`](CITATION.cff)。供 LLM 阅读的项目摘要：[`llms.txt`](llms.txt)。
 
 ## ⭐ Star History
 

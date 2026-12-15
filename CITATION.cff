@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "Agent Evaluation & Benchmarks"
+abstract: >-
+  A bilingual (English / Chinese) knowledge base and toolkit for evaluating
+  AI agents (LLM agents): evaluation methodology and metrics (pass@k, pass^k),
+  90+ agent benchmarks from Chinese and international teams, published
+  benchmark results, copy-paste LLM-as-a-judge prompt templates, and evalkit,
+  a zero-dependency Python evaluation harness.
+authors:
+  - name: vipcong816
+repository-code: "https://github.com/vipcong816/agent-evaluation-benchmark"
+url: "https://github.com/vipcong816/agent-evaluation-benchmark"
+license: CC-BY-4.0
+version: 0.1.0
+date-released: 2026-12-14
+keywords:
+  - agent-evaluation
+  - llm-agents
+  - benchmarks
+  - llm-as-a-judge
+  - ai-agents
