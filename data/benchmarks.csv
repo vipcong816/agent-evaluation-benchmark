@@ -82,3 +82,11 @@ AgentHarm,international,MATS et al.,2024,safety-misuse,110 behaviors,harm rate +
 InjecAgent,international,US universities,2024,safety-injection,"1,000+ cases",attack success rate,active,
 OS-Harm,international,EPFL,2025,safety-computer-use,150 tasks,LLM-judge safety rate,active,https://github.com/tml-epfl/os-harm
 SOTOPIA,international,CMU,2024,social-multiagent,scenario sets,7-dimension social scores,active,https://sotopia.world/
+AutomationBench,international,Zapier,2026,workplace-automation,600 public + held-out (v1.5),pass^5 + mastery (efficiency-adjusted),active,https://zapier.com/blog/behind-the-scenes-automationbench-1-5/
+PSIVal,international,Meta,2026,personal-assistant-long-horizon,37 scenarios,avg pass / pass@5 / pass^5 / cost per rollout,active,https://research.meta.ai/blog/psival
+Cooperation Bench,international,Scale AI,2026,workplace-multi-party,75 tasks (25 public),pass^3 + never-do penalties,active,https://labs.scale.com/blog/cooperation-bench
+AA-CalendarBench,international,Artificial Analysis,2026,assistant-productivity,13 scenarios,"pass^5 (>=90% points, no hard fail)",active,https://artificialanalysis.ai/articles/aa-calendarbench
+QualsBench,international,Quadrillion,2026,ai-research,160 tasks (80 public),held-out score + Elo,active,https://quadrillion.ai/blog/qualsbench
+CoworkerBench,international,Mercor,2026,workplace,100 tasks,organizational task success,active,https://www.mercor.com/blog/coworkerbench/
+Horizon-SRE,international,Ocular AI,2026,it-ops,expert-authored incident tasks,rubric completion (final state),active,https://www.useocular.com/blog/introducing-horizon-sre
+FrontierCS 2,international,UC Berkeley (BAIR),2026,ai-research-coding,48 tasks / 13 domains,beat human reference on all held-out metrics,active,https://bair.berkeley.edu/blog/2026/12/02/fcs2/

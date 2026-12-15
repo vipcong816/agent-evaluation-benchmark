@@ -11,7 +11,8 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![evalkit tests](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml/badge.svg)](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml)
 
-> A curated, continuously-updated summary of **AI agent (LLM agent) evaluation methods**, plus a panorama of **60+ agent benchmarks** from Chinese and international teams: what to measure, how to measure, what to measure with, and what can go wrong.
+> A curated, continuously-updated summary of **AI agent (LLM agent) evaluation methods**, plus a panorama of **90+ agent benchmarks** from Chinese and international teams: what to measure, how to measure, what to measure with, and what can go wrong.
+> **Freshness policy**: methodology & commentary sources are all from **2026+**; benchmark original papers are tagged by release year (historical record), with status re-verified against 2026 sources.
 > **The only bilingual (EN/中文) tracker covering both Chinese and international agent benchmarks — with runnable code ([`evalkit/`](evalkit/)) and [published results](docs/en/09-benchmark-results.md).**
 > Verified up to **Dec 2026**. If this helps you, a ⭐ is appreciated.
 >
@@ -20,6 +21,7 @@
 ## 🔥 News
 
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
+- **[2026-12-15]** 2026-freshness pass: added [14 - 2026 Timeline](docs/en/14-2026-timeline.md); the **December benchmark wave** (AutomationBench 1.5, PSIVal, Cooperation Bench, AA-CalendarBench, FrontierCS 2, QualsBench, CoworkerBench, Horizon-SRE) into [doc 08](docs/en/08-china-and-international-benchmarks.md) + [doc 09](docs/en/09-benchmark-results.md) + `data/` (91 entries); [freshness policy](docs/en/07-references.md) formalized — all methodology sources from 2026+.
 - **[2026-12-15]** Added [13 - Benchmarks by Industry](docs/en/13-industry-vertical-benchmarks.md) (coverage grades + whitespace build advice); README TOC rebuilt as a grouped, section-detailed map.
 - **[2026-12-15]** New analysis: [where Chinese models stand on agent tasks](docs/en/09-benchmark-results.md) in doc 09; [eval-tool popularity tiers](docs/en/05-tools-and-frameworks.md) in doc 05; [benchmark landscape analysis](docs/en/08-china-and-international-benchmarks.md) computed from `data/benchmarks.json` (yearly explosion, domain hotspots, half-life) in doc 08 §8.5; Chinese-leaderboard resources in [doc 07](docs/en/07-references.md).
 - **[2026-12-14]** Practitioner content upgrade: [11 - Judge Prompt Library](docs/en/11-judge-prompt-library.md) (copy-paste templates), [12 - Cheatsheet](docs/en/12-cheatsheet.md) (one-page reference), machine-readable [`data/benchmarks.json`](data/benchmarks.json) (83 entries), trend charts in [doc 09](docs/en/09-benchmark-results.md).
@@ -48,13 +50,14 @@
 - **[09 Benchmark Results](docs/en/09-benchmark-results.md)** — published scores by domain (coding, customer service, general, web/computer, deep research, mobile, planning, safety) · Chinese-model agent landscape (our analysis) · saturation & human-gap charts
 - **[10 International Benchmarks in Detail](docs/en/10-international-benchmarks.md)** — per-dataset profiles of ~20 major English benchmarks · selection summary
 - **[13 Benchmarks by Industry](docs/en/13-industry-vertical-benchmarks.md)** — software/IT · customer service & retail · medical · finance · legal · education · travel · workplace · research · safety · assistants & devices · whitespace & build advice
+- **[14 2026 Timeline](docs/en/14-2026-timeline.md)** — the year in agent evaluation, month by month · pass^k goes mainstream · defect audits become routine · dynamic multi-party environments · correct + efficient + compliant scoring
 
 **🧰 Practitioner toolkit — copy, run, reuse**
 
 - **[11 Judge Prompt Library](docs/en/11-judge-prompt-library.md)** — 9 copy-paste judge templates (goal completion, grounding, false completion, policy, pairwise, safety…) + 6 usage rules
 - **[12 Cheatsheet](docs/en/12-cheatsheet.md)** — metrics table · grader decision tree · benchmark quick-pick · judge rules · pre-launch checklist · 30-min quick start
 - **[`evalkit/`](evalkit/)** — zero-dependency Python toolkit: deterministic graders · per-dimension LLM judge · pass@k/pass^k/Wilson CI stats · harness + markdown reports (39 unit tests)
-- **[`data/`](data/)** — machine-readable benchmark list: [`benchmarks.json`](data/benchmarks.json) ｜ [`benchmarks.csv`](data/benchmarks.csv) (83 entries, schema in [`data/README.md`](data/README.md))
+- **[`data/`](data/)** — machine-readable benchmark list: [`benchmarks.json`](data/benchmarks.json) ｜ [`benchmarks.csv`](data/benchmarks.csv) (91 entries, schema in [`data/README.md`](data/README.md))
 
 ## 🧰 Evalkit — runnable code
 

@@ -104,7 +104,21 @@ Reading TAU (τ-bench customer service) and BFCL-V3 (Berkeley function calling) 
 
 **Interpretation caveat**: ReLE's own changelog flags the gpt-6.2 series as scoring abnormally low on BFCL-V3, likely understating its real ability — when even the leaderboard maintainer warns about single-benchmark distortion, "read scores with care" ([doc 06](06-challenges-and-best-practices.md)) is not a formality. Its [coding board](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/Terminal-Bench-2.0.md) and [LMArena+AA composite](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/LMArena+AA.md) are worth cross-checking too.
 
-## 9.10 Three-year trends at a glance
+## 9.10 First results from the year-end benchmark wave (Nov–Dec 2026)
+
+> A visible wave of new benchmarks landed in November–December 2026 (full timeline in [doc 14](14-2026-timeline.md)); their first published results:
+
+| Benchmark | Institution | Top result | What stands out |
+| --- | --- | --- | --- |
+| [AutomationBench 1.5](https://zapier.com/blog/behind-the-scenes-automationbench-1-5/) | Zapier | Gemini 4 Neon xhigh **pass^5 = 71%** (runner-up ≤45%) | pass^5 + efficiency-adjusted mastery as headline metrics |
+| [PSIVal](https://research.meta.ai/blog/psival) | Meta | Best model 27.6% avg pass, **pass^5 only 5.4%** | 37 "months of life" long-horizon scenarios; up to 38 context compactions per run |
+| [Cooperation Bench](https://labs.scale.com/blog/cooperation-bench) | Scale | GPT-6.2 Astra **pass^3 = 39%**, Claude Fable 5.2 36%, all others ≤23% | Multi-party workplace coordination; 32% of runs trigger never-do penalties |
+| [AA-CalendarBench](https://artificialanalysis.ai/articles/aa-calendarbench) | Artificial Analysis | GPT-6.2 Astra / Claude Opus 5.5 / Fable 5.2 / Sonnet 5.5 (max) **pass^5 = 84.6%** | "Consistency separates models more than average score"; Sonnet 5.5 max uses 8× reasoning tokens to lift pass^5 from 7.7% to 84.6% |
+| [FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | UC Berkeley BAIR | Claude Opus 5.5 **28/48 (58%)**, Gemini 4 Carbon / Argon 26 | "Rewrite the paper's contribution, beat the authors"; a third of tasks unsolved by all 12 agents |
+| [Horizon-SRE](https://www.useocular.com/blog/introducing-horizon-sre) | Ocular | 13 models × 22 configs — **none passes every rubric item** | Black-Friday on-call incident response |
+| Audit news | [Amazon Science](https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark) | **40% of AutomationBench's 600 public tasks defective**; scores swing 40.7% vs 30.0% vs 13.2% across scaffolds | Another defect audit after SWE-bench; **the harness is a first-class experimental variable** |
+
+## 9.11 Three-year trends at a glance
 
 - **Saturation curves**: GAIA 15% (2023) → 94.35% (2026); SWE-bench Verified 33.2% (2024) → near-saturated then deprecated for contamination. Benchmark half-life ≈ 2 years.
 - **Human–agent gaps**: WebArena 14.41% vs 78.24% (2023), OSWorld 12.24% vs 72.36% (2024), WideSearch 5% vs ~100% (2025) — on long-horizon real tasks, agents are still chasing humans.

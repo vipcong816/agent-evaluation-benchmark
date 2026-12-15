@@ -2,7 +2,8 @@
 
 **English** | **[中文](../07-参考资料.md)**
 
-> Primary sources and further reading for this repository. Accessed 2026-12.
+> **Freshness policy**: methodology and commentary sources are all from **2026 or later**; benchmarks' original papers are tagged by their release year (historical record), with their current status re-verified against 2026 sources. Accessed 2026-12-15.
+> For a month-by-month 2026 timeline see [doc 14](14-2026-timeline.md).
 
 ## Surveys
 
@@ -19,6 +20,13 @@
 - [AI Agent Benchmarks vs Production Evals (2026) — Agnost](https://agnost.ai/blog/ai-agent-benchmarks-vs-production-evals/) — The full SWE-bench decay story (Verified deprecated, Pro ~30% defective), τ-bench / pass^k explained, benchmarks-vs-production-evals comparison.
 - [Agent evaluation metrics and AI agent benchmarks — evalshift](https://www.evalshift.dev/blog/agent-evaluation-metrics) — Per-benchmark metrics and status verified item-by-item as of 2026-11 (τ³-bench, GAIA saturation at 94.35%, Terminal-Bench versioning).
 - [Benchmark Landscape (2026) — MenuAgentic](https://menuagentic.com/deep-dives/evaluating-agents/benchmark-landscape-2026/) — Annual survey of the benchmark landscape.
+- [AutomationBench 1.5: Methodology and Findings — Zapier](https://zapier.com/blog/behind-the-scenes-automationbench-1-5/) (2026-12) — Design details of pass^5 as headline metric + efficiency-adjusted mastery.
+- [Shoring up the AutomationBench benchmark — Amazon Science](https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark) (2026-12) — Large-scale defect auditing (32k executions): 40% defective tasks; first-class harness effects on scores.
+- [PSIVal — Meta](https://research.meta.ai/blog/psival) (2026-12) — Long-horizon personal-assistant eval design: the utility bar also accounts for safety/privacy/authority.
+- [Cooperation Bench — Scale Labs](https://labs.scale.com/blog/cooperation-bench) (2026-12) — Dynamic multi-party environment design: correct answers change mid-task, never-do penalties, 25 open-sourced tasks.
+- [AA-CalendarBench — Artificial Analysis](https://artificialanalysis.ai/articles/aa-calendarbench) (2026-12) — Evidence that "consistency separates models more than average score".
+- [FrontierCS 2 — BAIR](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) (2026-12) — The deliberately strict "beat the authors on every held-out metric" criterion.
+- [QualsBench — Quadrillion](https://quadrillion.ai/blog/qualsbench) (2026-12) ｜ [CoworkerBench — Mercor](https://www.mercor.com/blog/coworkerbench/) (2026-12) ｜ [Horizon-SRE — Ocular](https://www.useocular.com/blog/introducing-horizon-sre) (2026-11).
 
 ## Official benchmark resources
 

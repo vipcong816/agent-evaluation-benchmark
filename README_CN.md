@@ -11,7 +11,8 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![evalkit tests](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml/badge.svg)](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml)
 
-> 系统梳理 AI Agent（LLM Agent）的**评测方法** + 收录国内外 **60+ 个 Agent 基准数据集**全景：评什么、怎么评、用什么评、有哪些坑。
+> 系统梳理 AI Agent（LLM Agent）的**评测方法** + 收录国内外 **90+ 个 Agent 基准数据集**全景：评什么、怎么评、用什么评、有哪些坑。
+> **时效政策**：方法论与评论类资料全部来自 **2026 年及以后**；基准原始论文按首发年份标注（历史档案），现状以 2026 年来源核验。
 > **唯一同时覆盖国内与国外 Agent 基准的中英双语总结——附带可运行代码（[`evalkit/`](evalkit/)）与[前人评测结果](docs/09-基准评测结果汇总.md)。**
 > 内容持续更新，当前核验至 **2026-12**。觉得有用欢迎 ⭐ Star。
 >
@@ -20,6 +21,7 @@
 ## 🔥 更新记录
 
 - **[2026-12-14]** 仓库更名 `agent-evaluation-benchmark`；README 全面改版（徽章、双语、知识地图）。
+- **[2026-12-15]** 2026 时效性优化：新增 [14-2026评测大事记](docs/14-2026评测大事记.md)；**12 月新基准潮**（AutomationBench 1.5、PSIVal、Cooperation Bench、AA-CalendarBench、FrontierCS 2、QualsBench、CoworkerBench、Horizon-SRE）入 [08 篇](docs/08-国内外Agent基准数据集.md) + [09 篇](docs/09-基准评测结果汇总.md) + `data/`（91 条）；确立[时效政策](docs/07-参考资料.md)——方法论资料全部来自 2026 年及以后。
 - **[2026-12-15]** 新增 [13-分行业Agent基准](docs/13-分行业Agent基准.md)（行业覆盖度评级 + 空白行业自建建议）；主页目录重构为分组多级详目。
 - **[2026-12-15]** 新增分析：[中文大模型的 Agent 能力观察](docs/09-基准评测结果汇总.md)入 09 篇；[评测工具热度梯队分析](docs/05-评测工具与框架.md)入 05 篇；基于 `data/benchmarks.json` 实算的 [基准数据格局分析](docs/08-国内外Agent基准数据集.md)（年度爆发、赛道冷热、半衰期）入 08 篇 8.5 节；中文榜单资源入 07 篇。
 - **[2026-12-14]** 实战向内容升级：[11-LLM评委提示词模板库](docs/11-LLM评委提示词模板库.md)（复制即用）、[12-评测速查手册](docs/12-评测速查手册.md)（一页收藏）、机器可读数据 [`data/benchmarks.json`](data/benchmarks.json)（83 条）、[09 篇](docs/09-基准评测结果汇总.md)新增趋势图。
@@ -48,13 +50,14 @@
 - **[09 基准评测结果汇总](docs/09-基准评测结果汇总.md)** —— 分领域公开成绩（编码/客服/通用/网页电脑/深度研究/手机/规划/安全）· 中文大模型 Agent 能力观察（我们的分析）· 饱和曲线与人机差距图
 - **[10 英文基准数据集详解](docs/10-英文基准数据集详解.md)** —— ~20 个重要英文基准的逐个档案 · 选型总结
 - **[13 分行业Agent基准](docs/13-分行业Agent基准.md)** —— 软件工程/IT · 客服零售电商 · 医疗 · 金融 · 法律政务 · 教育 · 旅行 · 职场 · 科研 · 安全 · 助理与终端 · 空白行业与自建建议
+- **[14 2026评测大事记](docs/14-2026评测大事记.md)** —— 逐月大事记 · pass^k 成为行业标准 · 缺陷审计常态化 · 动态多方环境 · 结果+效率+合规评分
 
 **🧰 实战工具 —— 可抄、可跑、可复用**
 
 - **[11 LLM评委提示词模板库](docs/11-LLM评委提示词模板库.md)** —— 9 个复制即用的评委模板（目标达成、grounding、虚假完成、政策遵循、成对比较、安全……）+ 六条军规
 - **[12 评测速查手册](docs/12-评测速查手册.md)** —— 指标速查 · 评分器决策树 · 基准速选 · 评委军规 · 上线清单 · 30 分钟快速开始
 - **[`evalkit/`](evalkit/)** —— 零依赖 Python 工具包：确定性评分器 · 分维度 LLM 评委 · pass@k/pass^k/Wilson CI 统计 · 运行框架 + Markdown 报告（39 个单元测试）
-- **[`data/`](data/)** —— 机器可读基准清单：[`benchmarks.json`](data/benchmarks.json) ｜ [`benchmarks.csv`](data/benchmarks.csv)（83 条，字段说明见 [`data/README.md`](data/README.md)）
+- **[`data/`](data/)** —— 机器可读基准清单：[`benchmarks.json`](data/benchmarks.json) ｜ [`benchmarks.csv`](data/benchmarks.csv)（91 条，字段说明见 [`data/README.md`](data/README.md)）
 
 ## 🧰 Evalkit —— 可运行的评测代码
 

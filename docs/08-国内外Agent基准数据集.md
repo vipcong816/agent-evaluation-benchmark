@@ -82,6 +82,7 @@
 | GAIA-2 | Meta（2025） | 异步、动态环境通用任务 | — | pass@1 | 最佳约 42%，继任者 |
 | [AssistantBench](https://assistantbench.github.io/) | 特拉维夫大学 / Google（2024） | 耗时的真实网页任务 | 214 任务 | 答案匹配 | 强调「时间消耗型」任务 |
 | [AppWorld](https://github.com/StonyBrookNLP/appworld) | Stony Brook / Salesforce（2024） | 9 个日常 App 生态上的复杂任务（编程式 API） | 750 任务 | 状态校验 | 高保真模拟，含干扰应用 |
+| [PSIVal](https://research.meta.ai/blog/psival) | Meta（2026-12） | 长程个人助理：「数月人生」目标达成 | 37 场景 | 平均 pass / pass@5 / **pass^5** / 每次成本 | 最强模型 pass^5 仅 5.4%，单次最多压缩上下文 38 次 |
 
 ### 工具使用
 
@@ -140,6 +141,8 @@
 | [DABstep](https://github.com/adyen/DABstep) | HuggingFace + Adyen（2025） | 多步数据分析（含代码执行） | 450 任务 | 严格答案匹配 | 财务数据背景 |
 | [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | OSU（2024） | 数据驱动科学发现（代码生成+执行） | 102 任务 | 执行成功 + 专家校验 | 覆盖 4 学科 |
 | [Spider 2.0](https://spider2-sql.github.io/) | Yale 等（2024） | 企业级 text2SQL 多步工作流 | 632 任务 | 执行结果匹配 | 接近真实数据工程 |
+| [FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | UC Berkeley BAIR（2026-12） | 删掉论文核心贡献，Agent 重写并全指标赢过原作者 | 48 任务 / 13 域 | 全部 held-out 指标超越人类参考解 | 判据极严；榜首 Claude Opus 5.5 28/48 |
+| [QualsBench](https://quadrillion.ai/blog/qualsbench) | Quadrillion（2026-12） | 「博士资格考试」式计算研究任务 | 160（80 公开） | held-out 数据得分 + Elo | 极简提示原则 |
 
 ### 深度研究 / 信息检索
 
@@ -158,6 +161,11 @@
 | ITBench | IBM（2025） | IT 运维 / SRE 故障诊断修复 | 100+ 场景 | 诊断 / 修复准确率 | 企业 IT 自动化 |
 | [GDPval](https://openai.com/index/gdpval/) | OpenAI（2025） | 44 个职业的真实工作交付物 | 220+ 任务 | 专家盲评胜率 | 非纯 Agent 基准，衡量 agentic 交付质量 |
 | Vending-Bench | Andon Labs（2025） | 长期经营自动售货机业务 | 模拟环境 | 期末净资产 | 长程一致性 / 防「跑偏」 |
+| [AutomationBench](https://zapier.com/blog/behind-the-scenes-automationbench-1-5/) | Zapier（2026，v1.5） | 跨 App 业务流自动化 | 600 公开 + 私有 | **pass^5** + 效率调整 mastery | Gemini 4 Neon 71% 居首；Amazon 审计发现公开题 40% 有缺陷 |
+| [Cooperation Bench](https://labs.scale.com/blog/cooperation-bench) | Scale AI（2026-12） | 多方职场协作（任务中途正确答案会变） | 75（25 公开） | pass^3 + never-do 惩罚 | 榜首 GPT-6.2 Astra 仅 39%；32% 运行触发红线惩罚 |
+| [CoworkerBench](https://www.mercor.com/blog/coworkerbench/) | Mercor（2026-12） | 「难在组织而非技术」的职场任务 | 100 | 组织任务成功率 | — |
+| [AA-CalendarBench](https://artificialanalysis.ai/articles/aa-calendarbench) | Artificial Analysis（2026-12） | 高管日历+收件箱一致性 | 13 场景 | pass^5（≥90% 分且无硬失败） | 四模型并列 84.6%；一致性比平均分更区分模型 |
+| [Horizon-SRE](https://www.useocular.com/blog/introducing-horizon-sre) | Ocular AI（2026-11） | 黑五值班故障响应 | 专家编写任务 | rubric 完成度（终态） | 13 模型 × 22 配置无一全通过 |
 
 ### 安全
 
@@ -204,18 +212,18 @@
 
 | 维度 | 分布 |
 | --- | --- |
-| 总量 | 83 个（国内 29 / 国际 54，国内占 35%） |
-| 年代 | 2019: 1 ｜ 2022: 1 ｜ 2023: 10 ｜ **2024: 42（占 51%）** ｜ 2025: 28 ｜ 2026: 1（年初） |
-| 状态 | 活跃 69（83%）｜ 经典 10 ｜ 需警惕 2 ｜ 饱和 1 ｜ 弃用 1 |
-| 主导方 | 公司主导 39（47%）｜ 学术主导 44（53%）（国内 13/29 公司，国际 26/54 公司） |
+| 总量 | 91 个（国内 29 / 国际 62，国内占 32%） |
+| 年代 | 2019: 1 ｜ 2022: 1 ｜ 2023: 10 ｜ **2024: 42（占 46%）** ｜ 2025: 28 ｜ 2026: 9（其中 8 个在 12 月） |
+| 状态 | 活跃 77（85%）｜ 经典 10 ｜ 需警惕 2 ｜ 饱和 1 ｜ 弃用 1 |
+| 主导方 | 公司主导 46（51%）｜ 学术主导 45（49%）（国内 13/29 公司，国际 33/62 公司） |
 
 ### 六个判断
 
-1. **Agent 评测是门「新学科」**：2019–2022 四年仅 2 个基准，2024 年单年爆发 42 个（占总量一半）——它随 Agent 产品化而生，方法论远未定型（[06 篇](06-挑战与最佳实践.md) 的三难即源于此）。
+1. **Agent 评测是门「新学科」**：2019–2022 四年仅 2 个基准，2024 年单年爆发 42 个（占 46%）——它随 Agent 产品化而生，方法论远未定型（[06 篇](06-挑战与最佳实践.md) 的三难即源于此）。且 2026 年未过半已新增 9 个，其中 8 个集中在 12 月——年末出现明显的新基准潮（见 [14 篇](14-2026评测大事记.md)）。
 2. **国内 2023 入场、2024 爆发**：国内 2023 年仅 3 个（THUDM 的 AgentBench / ToolBench、阿里 API-Bank），2024 年 16 个（占国内总量 55%）——起步晚一年，增速更快。
 3. **赛道冷热极度不均**：web（13）+ 工具使用（12）占总量 30%，是最卷的红海；而医疗、社会模拟、CRM、IT 运维、长程一致性各仅 1 个——**想做新基准，空白在这些垂直场景**。
 4. **国内外赛道偏好明显不同**：国内重仓工具使用（8/29，28%）与中文深度搜索（4 个且全部 2025 年发布：BrowseComp-ZH、xbench-DeepSearch、WideSearch、DeepResearch Bench）——直接对应国内「搜索/研究类 Agent」的产品热；国际重仓网页操作（10/54）与编码（6/54）。
-5. **基准半衰期真实存在**：已出现 1 个饱和（GAIA）、1 个弃用（SWE-bench Verified）、2 个需警惕（SWE-bench 系）。按 [09 篇](09-基准评测结果汇总.md) 的饱和曲线外推，今天活跃的 69 个里，两年后会有相当比例进入「谨慎解读」名单——**给每个基准标注时间戳，是本目录最重要的元数据**。
+5. **基准半衰期真实存在**：已出现 1 个饱和（GAIA）、1 个弃用（SWE-bench Verified）、2 个需警惕（SWE-bench 系）。按 [09 篇](09-基准评测结果汇总.md) 的饱和曲线外推，今天活跃的 77 个里，两年后会有相当比例进入「谨慎解读」名单——**给每个基准标注时间戳，是本目录最重要的元数据**。
 6. **公司与学术各半，但角色不同**：公司造基准为选型与生态（字节 WideSearch、阿里 WebWalker、红杉 xbench、Salesforce AppWorld），学术造基准为定义问题（THUDM、CMU、Stanford）；周更/月更的几乎全是公司或平台型榜单——**追数据新鲜度跟公司，追方法严谨性看学术**。
 
 ---

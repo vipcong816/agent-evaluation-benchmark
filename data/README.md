@@ -2,7 +2,7 @@
 
 **English** | 中文见下
 
-`benchmarks.json` / `benchmarks.csv` — 83 agent benchmarks (29 from Chinese teams, 54 international), mirroring [docs/08](../docs/en/08-china-and-international-benchmarks.md) and [docs/10](../docs/en/10-international-benchmarks.md). Updated 2026-12-14.
+`benchmarks.json` / `benchmarks.csv` — 91 agent benchmarks (29 from Chinese teams, 62 international), mirroring [docs/08](../docs/en/08-china-and-international-benchmarks.md) and [docs/10](../docs/en/10-international-benchmarks.md). Updated 2026-12-15.
 
 **Schema** (per entry):
 
@@ -33,4 +33,4 @@ Contributions: edit `benchmarks.json` and regenerate the CSV (`python -c "..."` 
 
 ---
 
-`benchmarks.json` / `benchmarks.csv` —— 83 个 Agent 基准（国内团队 29 个、国际 54 个），与 [08 篇](../docs/08-国内外Agent基准数据集.md)、[10 篇](../docs/10-英文基准数据集详解.md) 对应，更新于 2026-12-14。字段含义见上表。欢迎 PR 补充（保持 JSON 与 CSV 一致）。
+`benchmarks.json` / `benchmarks.csv` —— 91 个 Agent 基准（国内团队 29 个、国际 62 个），与 [08 篇](../docs/08-国内外Agent基准数据集.md)、[10 篇](../docs/10-英文基准数据集详解.md) 对应，更新于 2026-12-15。字段含义见上表。欢迎 PR 补充（保持 JSON 与 CSV 一致）。

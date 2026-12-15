@@ -82,6 +82,7 @@
 | GAIA-2 | Meta (2025) | Asynchronous, dynamic-environment general tasks | — | pass@1 | Best ≈ 42%; the successor |
 | [AssistantBench](https://assistantbench.github.io/) | Tel Aviv University / Google (2024) | Time-consuming real web tasks | 214 tasks | Answer match | Emphasizes "time-consuming" tasks |
 | [AppWorld](https://github.com/StonyBrookNLP/appworld) | Stony Brook / Salesforce (2024) | Complex tasks over a 9-app everyday ecosystem (programmatic APIs) | 750 tasks | State checks | High-fidelity simulation with distractor apps |
+| [PSIVal](https://research.meta.ai/blog/psival) | Meta (2026-12) | Long-horizon personal assistance over "months of life" | 37 scenarios | avg pass / pass@5 / **pass^5** / cost per rollout | Best model pass^5 only 5.4%; up to 38 context compactions per run |
 
 ### Tool use
 
@@ -140,6 +141,8 @@
 | [DABstep](https://github.com/adyen/DABstep) | HuggingFace + Adyen (2025) | Multi-step data analysis (with code execution) | 450 tasks | Strict answer match | Financial data context |
 | [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) | OSU (2024) | Data-driven scientific discovery (code generation + execution) | 102 tasks | Execution success + expert verification | Covers 4 disciplines |
 | [Spider 2.0](https://spider2-sql.github.io/) | Yale et al. (2024) | Enterprise-grade multi-step text-to-SQL workflows | 632 tasks | Execution result match | Close to real data engineering |
+| [FrontierCS 2](https://bair.berkeley.edu/blog/2026/12/02/fcs2/) | UC Berkeley BAIR (2026-12) | Delete a paper's key contribution; the agent must beat the authors on every metric | 48 tasks / 13 domains | Pass only if final patch beats the human reference on all held-out metrics | Deliberately strict; leader Claude Opus 5.5 at 28/48 |
+| [QualsBench](https://quadrillion.ai/blog/qualsbench) | Quadrillion (2026-12) | "PhD qualifying exam" computational research tasks | 160 (80 public) | Held-out score + Elo | Parsimony principle |
 
 ### Deep research / information seeking
 
@@ -158,6 +161,11 @@
 | ITBench | IBM (2025) | IT ops / SRE fault diagnosis and repair | 100+ scenarios | Diagnosis / repair accuracy | Enterprise IT automation |
 | [GDPval](https://openai.com/index/gdpval/) | OpenAI (2025) | Real work deliverables across 44 occupations | 220+ tasks | Expert blind win-rate | Not a pure agent benchmark; measures agentic deliverable quality |
 | Vending-Bench | Andon Labs (2025) | Running a vending-machine business long-term | Simulated environment | Final net worth | Long-horizon coherence / anti-derailment |
+| [AutomationBench](https://zapier.com/blog/behind-the-scenes-automationbench-1-5/) | Zapier (2026, v1.5) | Cross-app business-workflow automation | 600 public + held-out | **pass^5** + efficiency-adjusted mastery | Gemini 4 Neon leads at 71%; Amazon audit found 40% of public tasks defective |
+| [Cooperation Bench](https://labs.scale.com/blog/cooperation-bench) | Scale AI (2026-12) | Multi-party workplace coordination (the correct answer changes mid-task) | 75 (25 public) | pass^3 + never-do penalties | Leader GPT-6.2 Astra only 39%; 32% of runs trigger red-line penalties |
+| [CoworkerBench](https://www.mercor.com/blog/coworkerbench/) | Mercor (2026-12) | Workplace tasks that are "organizationally, not technically, hard" | 100 | Organizational task success | — |
+| [AA-CalendarBench](https://artificialanalysis.ai/articles/aa-calendarbench) | Artificial Analysis (2026-12) | Executive calendar + inbox consistency | 13 scenarios | pass^5 (≥90% points, no hard fail) | Four-way tie at 84.6%; consistency separates models more than averages |
+| [Horizon-SRE](https://www.useocular.com/blog/introducing-horizon-sre) | Ocular AI (2026-11) | Black-Friday on-call incident response | Expert-authored tasks | Rubric completion (final state) | No configuration of 13 models passes every rubric item |
 
 ### Safety
 
@@ -204,18 +212,18 @@
 
 | Dimension | Distribution |
 | --- | --- |
-| Total | 83 (Chinese teams 29 / international 54; 35% Chinese) |
-| By year | 2019: 1 ｜ 2022: 1 ｜ 2023: 10 ｜ **2024: 42 (51%)** ｜ 2025: 28 ｜ 2026: 1 (year-start) |
-| Status | active 69 (83%) ｜ classic 10 ｜ caution 2 ｜ saturated 1 ｜ deprecated 1 |
-| Led by | companies 39 (47%) ｜ academia 44 (53%) (China: 13/29 company-led; international: 26/54) |
+| Total | 91 (Chinese teams 29 / international 62; 32% Chinese) |
+| By year | 2019: 1 ｜ 2022: 1 ｜ 2023: 10 ｜ **2024: 42 (46%)** ｜ 2025: 28 ｜ 2026: 9 (8 of them in December) |
+| Status | active 77 (85%) ｜ classic 10 ｜ caution 2 ｜ saturated 1 ｜ deprecated 1 |
+| Led by | companies 46 (51%) ｜ academia 45 (49%) (China: 13/29 company-led; international: 33/62) |
 
 ### Six takeaways
 
-1. **Agent evaluation is a young discipline**: only 2 benchmarks existed across 2019–2022; 2024 alone produced 42 (half the total). It was born with agent productization, and its methodology is far from settled (hence the trilemma in [doc 06](06-challenges-and-best-practices.md)).
+1. **Agent evaluation is a young discipline**: only 2 benchmarks existed across 2019–2022; 2024 alone produced 42 (46% of the total). It was born with agent productization, and its methodology is far from settled (hence the trilemma in [doc 06](06-challenges-and-best-practices.md)). And 2026 has already added 9 — 8 of them in December alone, a clear year-end benchmark wave (see [doc 14](14-2026-timeline.md)).
 2. **China entered in 2023 and exploded in 2024**: just 3 Chinese benchmarks in 2023 (THUDM's AgentBench / ToolBench, Alibaba's API-Bank), then 16 in 2024 (55% of the Chinese total) — a year late to start, a faster ramp.
 3. **Crowded vs empty domains**: web (13) + tool-use (12) make up 30% of everything — the reddest ocean; medical, social simulation, CRM, IT-ops, and long-horizon coherence have exactly one each — **the whitespace for new benchmarks is in these verticals**.
 4. **Chinese and international teams bet on different domains**: Chinese benchmarks concentrate on tool use (8/29, 28%) and Chinese-web deep search (4, all released in 2025: BrowseComp-ZH, xbench-DeepSearch, WideSearch, DeepResearch Bench) — mirroring the domestic "search/research agent" product wave; international ones concentrate on web operation (10/54) and coding (6/54).
-5. **Benchmark half-life is real**: already 1 saturated (GAIA), 1 deprecated (SWE-bench Verified), 2 on caution (the SWE-bench family). Extrapolating the saturation curve from [doc 09](09-benchmark-results.md), a good share of today's 69 active benchmarks will read as "interpret with care" within two years — **timestamping every entry is this catalogue's most important metadata**.
+5. **Benchmark half-life is real**: already 1 saturated (GAIA), 1 deprecated (SWE-bench Verified), 2 on caution (the SWE-bench family). Extrapolating the saturation curve from [doc 09](09-benchmark-results.md), a good share of today's 77 active benchmarks will read as "interpret with care" within two years — **timestamping every entry is this catalogue's most important metadata**.
 6. **Companies and academia build for different reasons**: companies build benchmarks for model selection and ecosystem (ByteDance's WideSearch, Alibaba's WebWalker, HongShan's xbench, Salesforce's AppWorld); academia builds them to define problems (THUDM, CMU, Stanford). Weekly/monthly-updated leaderboards are almost all company- or platform-run — **follow companies for freshness, academia for rigor**.
 
 ---
