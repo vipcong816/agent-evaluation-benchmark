@@ -85,7 +85,41 @@
 | OS-Harm | o4-mini / Claude 3.7 Sonnet / Gemini 2.5 Pro / 2.5 Flash | 27% / 29% / 27% / 26% | Same | 2025 | Same |
 | OS-Harm | All models on clearly malicious instructions | 50–70% direct compliance | Misuse compliance rate | 2025 | Same — alignment badly fails in agentic settings |
 
-## 9.9 Three-year trends at a glance
+## 9.9 Chinese-model agent rankings (ReLE leaderboard, 2026-12)
+
+> Source: [chinese-llm-benchmark (ReLE)](https://github.com/jeinlee1991/chinese-llm-benchmark) — the most frequently updated Chinese-LLM evaluation leaderboard (428 models, 7 domains, ~300 dimensions, weekly updates). Its "agent & tool use" domain averages TAU (τ-bench) and BFCL-V3; full tables live in its [leaderboard directory](https://github.com/jeinlee1991/chinese-llm-benchmark/tree/main/leaderboard).
+
+### TAU (τ-bench, airline + retail)
+
+| # | Model | Organization (type) | Accuracy |
+| ---: | --- | --- | --- |
+| 1 | deepseek-v4-pro | DeepSeek (open) | 77.5% |
+| 2 | gpt-6.2-astra | OpenAI (commercial) | 77.5% |
+| 3 | hy4-preview | Tencent (open) | 77.5% |
+| 4 | glm-5.4 | Zhipu AI (commercial) | 77.5% |
+| 5 | kimi-k3.1-pro | Moonshot AI (open) | 77.5% |
+| 6 | claude-opus-4.8 | Anthropic (commercial) | 77.5% |
+| 7 | gemini-4-argon | Google (commercial) | 75.0% |
+| 8 | mimo-v2.5-pro | Xiaomi (open) | 75.0% |
+
+→ The top tier is jointly held by open Chinese models and frontier commercial ones: DeepSeek, Tencent Hunyuan, GLM, Kimi and Xiaomi are now tied with GPT/Claude.
+
+### BFCL-V3 (Berkeley function calling)
+
+| # | Model | Organization (type) | Accuracy |
+| ---: | --- | --- | --- |
+| 1 | gemini-4-carbon | Google (commercial) | 79.1% |
+| 2 | gemini-4-neon | Google (commercial) | 77.3% |
+| 3 | MiniMax-M2.7 | MiniMax (commercial) | 76.5% |
+| 4 | GLM-5.1 | Zhipu AI (open) | 76.0% |
+| 5 | glm-5.2 | Zhipu AI (open) | 75.7% |
+| 6 | claude-opus-5.5 | Anthropic (commercial) | 74.1% |
+
+→ Gemini-4 leads tool calling, with MiniMax / GLM within 3 points.
+
+**Two caveats**: ① ReLE's own changelog notes the gpt-6.2 series scores abnormally low on BFCL-V3 and may underestimate its true ability — one more case for "read single-benchmark scores with care" (see [doc 06](06-challenges-and-best-practices.md)); ② the same project also runs a [coding board](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/Terminal-Bench-2.0.md) (livecodebench + Terminal-Bench-2.0) and an [LMArena+AA composite](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/LMArena+AA.md).
+
+## 9.10 Three-year trends at a glance
 
 - **Saturation curves**: GAIA 15% (2023) → 94.35% (2026); SWE-bench Verified 33.2% (2024) → near-saturated then deprecated for contamination. Benchmark half-life ≈ 2 years.
 - **Human–agent gaps**: WebArena 14.41% vs 78.24% (2023), OSWorld 12.24% vs 72.36% (2024), WideSearch 5% vs ~100% (2025) — on long-horizon real tasks, agents are still chasing humans.

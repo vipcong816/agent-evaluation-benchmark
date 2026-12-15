@@ -39,6 +39,14 @@
 - Retrieval / deep search: [BrowseComp-ZH](https://github.com/PALIN2018/BrowseComp-ZH) ｜ [xbench](https://xbench.org/) ｜ [WideSearch](https://github.com/ByteDance-Seed/WideSearch) ｜ [DeepResearch Bench](https://github.com/Ayanami0730/deep_research_bench) ｜ [WebVoyager](https://github.com/MinorJerry/WebVoyager) ｜ [WebCanvas](https://github.com/iMeanAI/WebCanvas)
 - Others: [API-Bank (Alibaba)](https://github.com/AlibabaResearch/DAMO-ConvAI) ｜ [Seal-Tools (Fudan)](https://github.com/fairyshine/Seal-Tools) ｜ [Multi-SWE-bench (ByteDance)](https://github.com/multi-swe-bench/multi-swe-bench) ｜ [Mobile-Bench (Xiaomi)](https://github.com/XiaoMi/MobileBench) ｜ [ChinaTravel (NJU LAMDA)](https://sh-jj.github.io/ChinaTravel/) ｜ [RiOSWorld](https://github.com/yjyddq/RiOSWorld) ｜ [InfiAgent-DABench (THU)](https://github.com/InfiAgent/InfiAgent)
 
+## Chinese LLM leaderboards & data resources
+
+- [chinese-llm-benchmark (ReLE)](https://github.com/jeinlee1991/chinese-llm-benchmark) — by NoneLinear; the most frequently updated Chinese-LLM leaderboard: 428+ models, 7 domains, ~300 dimensions, weekly updates; [ReLE tech report (arXiv)](https://www.arxiv.org/abs/2601.17399)
+  - Agent boards: [agent & tool use (TAU+BFCL-V3)](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/agent与工具调用.md) ｜ [TAU](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/TAU.md) ｜ [BFCL-V3](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/BFCL-V3.md)
+  - Coding boards: [livecodebench](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/livecodebench.md) ｜ [Terminal-Bench-2.0](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/leaderboard/Terminal-Bench-2.0.md)
+  - Notable data assets: **2M+ model-defect library** (for community analysis), [weekly new-model tracker](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/每周最新模型.md), [hot50 eval-repo list](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/GitHub热门评测repo.md), [LMArena + AA composite](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/LMArena+AA.md)
+- Other Chinese comprehensive leaderboards: [SuperCLUE](https://github.com/CLUEbenchmark/SuperCLUE) ｜ [OpenCompass](https://github.com/open-compass/opencompass) (Shanghai AI Lab)
+
 ## Tool documentation
 
 - [LangSmith](https://docs.smith.langchain.com/) ｜ [Langfuse](https://langfuse.com/docs) ｜ [Inspect AI](https://inspect.aisi.org.uk/) ｜ [OpenAI Evals](https://github.com/openai/evals) ｜ [DeepEval](https://deepeval.com/docs) ｜ [Promptfoo](https://promptfoo.dev/docs) ｜ [RAGAS](https://docs.ragas.io/)

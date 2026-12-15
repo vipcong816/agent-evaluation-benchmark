@@ -22,6 +22,25 @@
 | **Braintrust** | Platform | Evals + dataset management + prompt playground in one | No | Product teams end-to-end |
 | **Official harnesses** (AgentBench / OSWorld / WebArena) | Framework | Official environments for the corresponding benchmarks | ✅ | Benchmark reproduction & selection |
 
+## 5.2b Community popularity (GitHub stars, 2026-12)
+
+> Source: the [hot50 eval-repo list](https://github.com/jeinlee1991/chinese-llm-benchmark/blob/main/GitHub热门评测repo.md) maintained by the ReLE leaderboard. Stars signal community adoption — an input to selection, not a quality metric.
+
+| Tool | Stars | Positioning |
+| --- | ---: | --- |
+| [Langfuse](https://github.com/langfuse/langfuse) | 32.9k | Open-source observability + evals |
+| [Promptfoo](https://github.com/promptfoo/promptfoo) | 24.2k | Declarative testing + red teaming |
+| [Opik](https://github.com/comet-ml/opik) (Comet) | 21.3k | Tracing + automated evals + production dashboards |
+| [DeepEval](https://github.com/confident-ai/deepeval) | 17.5k | pytest-style component evals |
+| [RAGAS](https://github.com/explodinggradients/ragas) | 15.3k | RAG-specific evals |
+| [lm-evaluation-harness](https://github.com/EleutherAI/lm-evaluation-harness) (EleutherAI) | 13.6k | De-facto standard for base-model evals |
+| [Phoenix](https://github.com/Arize-ai/phoenix) (Arize) | 11.0k | AI observability + evals |
+| [garak](https://github.com/NVIDIA/garak) (NVIDIA) | 8.8k | LLM vulnerability scanner |
+| [OpenCompass](https://github.com/open-compass/opencompass) (Shanghai AI Lab) | 7.3k | Comprehensive Chinese eval platform (100+ datasets) |
+| [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) (OpenGVLab) | 4.3k | Multimodal-model evals (80+ benchmarks) |
+| [Agenta](https://github.com/Agenta-AI/agenta) | 4.5k | All-in-one LLMOps platform |
+| [judgeval](https://github.com/JudgmentLabs/judgeval) | 1.1k | Agent traces + post-training (RL/SFT) evals |
+
 ## 5.3 How trajectory evaluation is typically implemented
 
 Two mainstream paths for "how good is this trajectory":
