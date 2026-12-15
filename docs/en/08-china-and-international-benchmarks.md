@@ -196,6 +196,28 @@
 | Safety red-teaming | AgentDojo (injection) + OS-Harm (operation safety) | RiOSWorld (broad risk coverage), AgentHarm |
 | Workplace deliverables | TheAgentCompany, GDPval | xbench-Profession, ITBench |
 
+## 8.5 What the data says: landscape analysis (from [data/benchmarks.json](../../data/benchmarks.json))
+
+> A statistical read of the 83 benchmarks in this catalogue (snapshot 2026-12-14). The numbers are secondary; the judgments are the point.
+
+### Totals and distributions
+
+| Dimension | Distribution |
+| --- | --- |
+| Total | 83 (Chinese teams 29 / international 54; 35% Chinese) |
+| By year | 2019: 1 ｜ 2022: 1 ｜ 2023: 10 ｜ **2024: 42 (51%)** ｜ 2025: 28 ｜ 2026: 1 (year-start) |
+| Status | active 69 (83%) ｜ classic 10 ｜ caution 2 ｜ saturated 1 ｜ deprecated 1 |
+| Led by | companies 39 (47%) ｜ academia 44 (53%) (China: 13/29 company-led; international: 26/54) |
+
+### Six takeaways
+
+1. **Agent evaluation is a young discipline**: only 2 benchmarks existed across 2019–2022; 2024 alone produced 42 (half the total). It was born with agent productization, and its methodology is far from settled (hence the trilemma in [doc 06](06-challenges-and-best-practices.md)).
+2. **China entered in 2023 and exploded in 2024**: just 3 Chinese benchmarks in 2023 (THUDM's AgentBench / ToolBench, Alibaba's API-Bank), then 16 in 2024 (55% of the Chinese total) — a year late to start, a faster ramp.
+3. **Crowded vs empty domains**: web (13) + tool-use (12) make up 30% of everything — the reddest ocean; medical, social simulation, CRM, IT-ops, and long-horizon coherence have exactly one each — **the whitespace for new benchmarks is in these verticals**.
+4. **Chinese and international teams bet on different domains**: Chinese benchmarks concentrate on tool use (8/29, 28%) and Chinese-web deep search (4, all released in 2025: BrowseComp-ZH, xbench-DeepSearch, WideSearch, DeepResearch Bench) — mirroring the domestic "search/research agent" product wave; international ones concentrate on web operation (10/54) and coding (6/54).
+5. **Benchmark half-life is real**: already 1 saturated (GAIA), 1 deprecated (SWE-bench Verified), 2 on caution (the SWE-bench family). Extrapolating the saturation curve from [doc 09](09-benchmark-results.md), a good share of today's 69 active benchmarks will read as "interpret with care" within two years — **timestamping every entry is this catalogue's most important metadata**.
+6. **Companies and academia build for different reasons**: companies build benchmarks for model selection and ecosystem (ByteDance's WideSearch, Alibaba's WebWalker, HongShan's xbench, Salesforce's AppWorld); academia builds them to define problems (THUDM, CMU, Stanford). Weekly/monthly-updated leaderboards are almost all company- or platform-run — **follow companies for freshness, academia for rigor**.
+
 ---
 
 Previous: [03 Mainstream Benchmarks](03-mainstream-benchmarks.md) ｜ Next: [04 Methodology](04-methodology.md) ｜ Back to [README](../../README.md)

@@ -18,6 +18,8 @@
 | `status` | `active` / `classic` / `saturated` / `deprecated` / `caution` | maintenance & trust status as of 2026-12 |
 | `url` | string | official repo/site ("" if none) |
 
+**Analysis built on this data**: [doc 08 §8.5 — landscape analysis](../docs/en/08-china-and-international-benchmarks.md) (yearly explosion, origin/domain/status breakdowns, six takeaways).
+
 **Example usage:**
 
 ```python
