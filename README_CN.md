@@ -1,6 +1,6 @@
-![Agent Evaluation & Benchmarks — 60+ benchmarks, bilingual, evalkit code, updated 2026-12](assets/banner.svg)
+![Agent Evaluation Benchmark — 90+ benchmarks, bilingual, evalkit code, updated 2026-12](assets/banner.svg)
 
-# Agent 评测方法与基准数据集（Agent Evaluation & Benchmarks）
+# AI Agent 评测基准（Agent Evaluation Benchmark）
 
 **[English](README.md)** | **中文**
 
@@ -12,6 +12,7 @@
 [![evalkit tests](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml/badge.svg)](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml)
 
 > 系统梳理 AI Agent（LLM Agent）的**评测方法** + 收录国内外 **90+ 个 Agent 基准数据集**全景：评什么、怎么评、用什么评、有哪些坑。
+> **本索引收录的基准：** SWE-bench、Terminal-Bench、τ-bench（tau-bench）、GAIA、WebArena、OSWorld、AgentBench、BFCL、BrowseComp-ZH、xbench——方法、已发布成绩、评委提示词和 Python 评测代码都在。英文检索词同页可找：agent evaluation benchmark, LLM agent evaluation, AI agent benchmark。
 > **时效政策**：方法论与评论类资料全部来自 **2026 年及以后**；基准原始论文按首发年份标注（历史档案），现状以 2026 年来源核验。
 > **唯一同时覆盖国内与国外 Agent 基准的中英双语总结——附带可运行代码（[`evalkit/`](evalkit/)）与[前人评测结果](docs/09-基准评测结果汇总.md)。**
 > 内容持续更新，当前核验至 **2026-12**。觉得有用欢迎 ⭐ Star。
@@ -20,6 +21,7 @@
 
 ## 🔥 更新记录
 
+- **[2026-12-16]** 搜索摘要优化：GitHub About 简介和两份 README 开头改成人们实际输入的检索词（`agent evaluation benchmark`、`AI Agent 评测`），并写上常一起搜的基准名（SWE-bench、GAIA、WebArena、τ-bench、OSWorld、AgentBench）。
 - **[2026-12-14]** 仓库更名 `agent-evaluation-benchmark`；README 全面改版（徽章、双语、知识地图）。
 - **[2026-12-15]** AI 可发现性优化：新增 [`CITATION.cff`](CITATION.cff)（GitHub 引用按钮）与 [`llms.txt`](llms.txt)（供 LLM 阅读的项目摘要）；仓库描述与 topics 对齐 “agent evaluation benchmark” 等检索词。
 - **[2026-12-15]** 2026 时效性优化：新增 [14-2026评测大事记](docs/14-2026评测大事记.md)；**12 月新基准潮**（AutomationBench 1.5、PSIVal、Cooperation Bench、AA-CalendarBench、FrontierCS 2、QualsBench、CoworkerBench、Horizon-SRE）入 [08 篇](docs/08-国内外Agent基准数据集.md) + [09 篇](docs/09-基准评测结果汇总.md) + `data/`（91 条）；确立[时效政策](docs/07-参考资料.md)——方法论资料全部来自 2026 年及以后。

@@ -1,6 +1,6 @@
-![Agent Evaluation & Benchmarks — 60+ benchmarks, bilingual, evalkit code, updated 2026-12](assets/banner.svg)
+![Agent Evaluation Benchmark — 90+ benchmarks, bilingual, evalkit code, updated 2026-12](assets/banner.svg)
 
-# Agent Evaluation & Benchmarks
+# Agent Evaluation Benchmark
 
 **English** | **[中文](README_CN.md)**
 
@@ -12,6 +12,7 @@
 [![evalkit tests](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml/badge.svg)](https://github.com/vipcong816/agent-evaluation-benchmark/actions/workflows/evalkit-tests.yml)
 
 > A curated, continuously-updated summary of **AI agent (LLM agent) evaluation methods**, plus a panorama of **90+ agent benchmarks** from Chinese and international teams: what to measure, how to measure, what to measure with, and what can go wrong.
+> **Benchmarks in this index:** SWE-bench, Terminal-Bench, τ-bench (tau-bench), GAIA, WebArena, OSWorld, AgentBench, BFCL, BrowseComp-ZH, xbench — methods, published scores, judge prompts, and a Python harness. 中文同页可检索：AI Agent 评测、Agent 评测基准、Agent 基准数据集、LLM Agent 评测。
 > **Freshness policy**: methodology & commentary sources are all from **2026+**; benchmark original papers are tagged by release year (historical record), with status re-verified against 2026 sources.
 > **The only bilingual (EN/中文) tracker covering both Chinese and international agent benchmarks — with runnable code ([`evalkit/`](evalkit/)) and [published results](docs/en/09-benchmark-results.md).**
 > Verified up to **Dec 2026**. If this helps you, a ⭐ is appreciated.
@@ -20,6 +21,7 @@
 
 ## 🔥 News
 
+- **[2026-12-16]** Search-snippet pass: GitHub About text and the opening lines of both READMEs now lead with the queries people type (`agent evaluation benchmark`, `AI Agent 评测`) and the benchmark names searched alongside them (SWE-bench, GAIA, WebArena, τ-bench, OSWorld, AgentBench).
 - **[2026-12-14]** Repo renamed to `agent-evaluation-benchmark`; README redesigned (badges, bilingual, knowledge map).
 - **[2026-12-15]** AI-discoverability pass: added [`CITATION.cff`](CITATION.cff) (GitHub citation widget) and [`llms.txt`](llms.txt) (LLM-readable project summary); description and topics tuned to search phrases like "agent evaluation benchmark".
 - **[2026-12-15]** 2026-freshness pass: added [14 - 2026 Timeline](docs/en/14-2026-timeline.md); the **December benchmark wave** (AutomationBench 1.5, PSIVal, Cooperation Bench, AA-CalendarBench, FrontierCS 2, QualsBench, CoworkerBench, Horizon-SRE) into [doc 08](docs/en/08-china-and-international-benchmarks.md) + [doc 09](docs/en/09-benchmark-results.md) + `data/` (91 entries); [freshness policy](docs/en/07-references.md) formalized — all methodology sources from 2026+.
